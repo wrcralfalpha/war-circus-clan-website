@@ -11,8 +11,8 @@ Static bilingual website (German / English), prepared for GitHub Pages.
 - `legal/` separate legal notice and privacy template pages
 
 ## Current state
-- Official WAR CIRCUS Spreadshop linked from both language versions: https://war-circus.myspreadshop.de
-- The shop assortment has not been changed.
+- The Clan website is non-commercial. No shop, sales links or commercial offers are included.
+- WAR CIRCUS remains a separate identity and is not promoted or sold through the Clan website.
 - GitHub Pages is not enabled. The site is not yet publicly deployed as a website.
 - Legal pages are incomplete templates and must not be treated as final legal advice or published as completed legal notices.
 - The repository is public, so all source files are publicly visible.
