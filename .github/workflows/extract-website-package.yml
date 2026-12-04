@@ -1,0 +1,31 @@
+name: Extract website package
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  extract:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Extract website package
+        run: |
+          test -f war-circus-clan-website-package.zip
+          unzip -o war-circus-clan-website-package.zip -d .
+          echo "Extracted package contents:"
+          find . -maxdepth 2 -type f | sort
+      - name: Commit extracted website
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "No extracted changes to commit."
+          else
+            git commit -m "Extract website package into repository structure"
+            git push
+          fi
