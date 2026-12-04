@@ -6,7 +6,7 @@ TECHNICAL PREPARATION
 [x] Language detection and remembered manual language selection
 [x] Approved Clan logo and Master Clown artwork included
 [x] Gallery original download link and lightbox
-[x] Official Spreadshop URL linked in German and English pages
+[x] No commercial shop or sales links included in the Clan website
 [x] Internal relative links checked: no broken paths found
 [x] Temporary ZIP extraction automation and duplicate source copies removed
 [ ] Final visual review on mobile and desktop
@@ -24,4 +24,4 @@ CURRENT STATUS
 GitHub repository is public. GitHub Pages is not enabled. The website is not yet deployed as a public website.
 Legal pages remain incomplete templates. Do not treat them as final legal texts.
 
-Only the approved initial Clan logo and Master Clown artwork are included. The separate WAR CIRCUS Spreadshop assortment has not been changed.
+Only the approved initial Clan logo and Master Clown artwork are included. The Clan website is deliberately non-commercial. The separate WAR CIRCUS brand is not promoted here.
