@@ -13,11 +13,18 @@ jobs:
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
-      - name: Extract website package
+      - name: Extract website package into repository root
         run: |
+          set -e
           test -f war-circus-clan-website-package.zip
-          unzip -o war-circus-clan-website-package.zip -d .
-          echo "Extracted package contents:"
+          mkdir -p /tmp/website-package
+          unzip -o war-circus-clan-website-package.zip -d /tmp/website-package
+          if [ -d /tmp/website-package/war-circus-clan-website ]; then
+            cp -a /tmp/website-package/war-circus-clan-website/. .
+          else
+            cp -a /tmp/website-package/. .
+          fi
+          echo "Repository root after extraction:"
           find . -maxdepth 2 -type f | sort
       - name: Commit extracted website
         run: |
@@ -27,6 +34,6 @@ jobs:
           if git diff --cached --quiet; then
             echo "No extracted changes to commit."
           else
-            git commit -m "Extract website package into repository structure"
+            git commit -m "Place website package at repository root"
             git push
           fi
