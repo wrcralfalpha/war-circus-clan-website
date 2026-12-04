@@ -1,0 +1,1 @@
+Trigger extraction workflow after correcting the extraction path.
