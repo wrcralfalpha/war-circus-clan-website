@@ -7,6 +7,10 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: website-package-extraction
+  cancel-in-progress: false
+
 jobs:
   extract:
     runs-on: ubuntu-latest
@@ -35,5 +39,6 @@ jobs:
             echo "No extracted changes to commit."
           else
             git commit -m "Place website package at repository root"
+            git pull --rebase origin main
             git push
           fi
