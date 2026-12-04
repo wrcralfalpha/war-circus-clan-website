@@ -14,11 +14,11 @@ Static bilingual website (German / English), prepared for GitHub Pages.
 - The Clan website is non-commercial. No shop, sales links or commercial offers are included.
 - WAR CIRCUS remains a separate identity and is not promoted or sold through the Clan website.
 - GitHub Pages is not enabled. The site is not yet publicly deployed as a website.
-- Legal pages are incomplete templates and must not be treated as final legal advice or published as completed legal notices.
+- Legal pages are incomplete templates. The operator's name and postal address are inserted; contact details and legally accurate final wording still need review. Do not treat the pages as final legal texts.
 - The repository is public, so all source files are publicly visible.
 
 ## Before publication
-1. Decide how to provide the legally required operator address in the German legal notice. Do not publish until this is settled.
+1. The operator address has been supplied and inserted into the German legal notice. Do not publish until the contact email address has been supplied and the legal notice has been checked.
 2. Complete and verify the legal notice and privacy information against the actual hosting configuration and all external services.
 3. Check availability and registration of the desired domain `war-circus-clan.de`; this has not yet been verified.
 4. Review the site on mobile and desktop.
