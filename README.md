@@ -3,7 +3,7 @@
 Static bilingual website (German / English), prepared for GitHub Pages.
 
 ## Structure
-- `index.html` language redirect (German browser -> DE, otherwise EN; remembers no manual selection yet)
+- `index.html` language redirect (German browser -> DE, otherwise EN; remembers a manually selected language)
 - `de/` German pages
 - `en/` English pages
 - `assets/` approved initial logo and Master Clown artwork only
@@ -27,6 +27,6 @@ Static bilingual website (German / English), prepared for GitHub Pages.
 
 ## Notes
 - No external font service, analytics, advertising pixels or database are included.
-- The language redirect uses the browser language. A persistent manual language preference can be added in a later revision.
+- The language redirect uses the browser language. Manual DE/EN selection is stored in the browser and used by the root redirect.
 - The gallery image is linked to its original file and has a dedicated download link. Native right-click context menu remains enabled.
 - Legal pages are clearly marked as incomplete templates. Do not publish them as final legal texts.
