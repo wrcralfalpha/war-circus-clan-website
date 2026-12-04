@@ -13,15 +13,15 @@ TECHNICAL PREPARATION
 
 LEGAL AND PUBLICATION BLOCKERS
 [x] Operator address supplied and inserted in the German legal notice
-[ ] Supply a contact email address and complete and verify the legal notice
-[ ] Complete and verify privacy information for the actual hosting and external services
-[ ] Check availability and register war-circus-clan.de if desired
-[ ] Configure the registered domain and DNS if desired
-[ ] Explicit final approval from the site owner
-[ ] Enable GitHub Pages for main / root only after all blockers are resolved
+[x] Contact email and telephone number supplied and inserted in German and English legal notices
+[x] Privacy notices updated to describe GitHub Pages IP logging and browser language storage
+[ ] Final legal review of the legal notice and privacy information
+[x] No custom domain requested; use the standard GitHub Pages project URL
+[x] Explicit publication approval received from the site owner
+[ ] Enable GitHub Pages for main / root (requires Pages settings access)
 
 CURRENT STATUS
 GitHub repository is public. GitHub Pages is not enabled. The website is not yet deployed as a public website.
-Legal pages remain incomplete templates. Do not treat them as final legal texts.
+Contact details are complete. Privacy notices describe the planned GitHub Pages setup. Final legal review and visual review remain outstanding.
 
 Only the approved initial Clan logo and Master Clown artwork are included. The Clan website is deliberately non-commercial. The separate WAR CIRCUS brand is not promoted here.
