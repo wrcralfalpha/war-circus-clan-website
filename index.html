@@ -1,3 +1,3 @@
 <!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>WAR CIRCUS CLAN</title><script>
-(function(){var saved=localStorage.getItem('wc-language');var lang=saved||(navigator.language&&navigator.language.toLowerCase().startsWith('de')?'de':'en');location.replace('./'+lang+'/index.html');})();
+(function(){var saved=null;try{saved=localStorage.getItem('wc-language');}catch(e){}var lang=saved||(navigator.language&&navigator.language.toLowerCase().startsWith('de')?'de':'en');location.replace('./'+lang+'/index.html');})();
 </script><noscript><meta http-equiv="refresh" content="0;url=./en/index.html"></noscript></head><body><p><a href="./de/index.html">Deutsch</a> | <a href="./en/index.html">English</a></p></body></html>
