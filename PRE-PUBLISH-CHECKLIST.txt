@@ -12,8 +12,8 @@ TECHNICAL PREPARATION
 [ ] Final visual review on mobile and desktop
 
 LEGAL AND PUBLICATION BLOCKERS
-[ ] Decide how to provide the legally required operator address
-[ ] Complete and verify the legal notice
+[x] Operator address supplied and inserted in the German legal notice
+[ ] Supply a contact email address and complete and verify the legal notice
 [ ] Complete and verify privacy information for the actual hosting and external services
 [ ] Check availability and register war-circus-clan.de if desired
 [ ] Configure the registered domain and DNS if desired
