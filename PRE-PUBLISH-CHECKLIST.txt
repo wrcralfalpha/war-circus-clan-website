@@ -1,11 +1,27 @@
 WAR CIRCUS CLAN - PRE-PUBLICATION CHECKLIST
 
-[ ] Spreadshop URL inserted in DE and EN shop pages
-[ ] Impressum completed with actual operator details
-[ ] Datenschutz reviewed against actual hosting and all external services
-[ ] Domain war-circus-clan.de availability checked and registered (if desired)
-[ ] GitHub Pages enabled for main / root
-[ ] Mobile and desktop review completed
-[ ] Final approval given before public launch
+TECHNICAL PREPARATION
+[x] Static bilingual site structure in repository root
+[x] German and English page navigation
+[x] Language detection and remembered manual language selection
+[x] Approved Clan logo and Master Clown artwork included
+[x] Gallery original download link and lightbox
+[x] Official Spreadshop URL linked in German and English pages
+[x] Internal relative links checked: no broken paths found
+[x] Temporary ZIP extraction automation and duplicate source copies removed
+[ ] Final visual review on mobile and desktop
 
-Only the approved initial logo and Master Clown artwork are included.
+LEGAL AND PUBLICATION BLOCKERS
+[ ] Decide how to provide the legally required operator address
+[ ] Complete and verify the legal notice
+[ ] Complete and verify privacy information for the actual hosting and external services
+[ ] Check availability and register war-circus-clan.de if desired
+[ ] Configure the registered domain and DNS if desired
+[ ] Explicit final approval from the site owner
+[ ] Enable GitHub Pages for main / root only after all blockers are resolved
+
+CURRENT STATUS
+GitHub repository is public. GitHub Pages is not enabled. The website is not yet deployed as a public website.
+Legal pages remain incomplete templates. Do not treat them as final legal texts.
+
+Only the approved initial Clan logo and Master Clown artwork are included. The separate WAR CIRCUS Spreadshop assortment has not been changed.
