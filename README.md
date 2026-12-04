@@ -1,27 +1,32 @@
 # WAR CIRCUS CLAN Website
 
-Static bilingual website starter for GitHub Pages. No build step, database, CMS, analytics, external fonts or third-party scripts.
+Static bilingual website (German / English), prepared for GitHub Pages.
 
 ## Structure
-- `index.html`: browser-language detection and redirect; remembers manual DE/EN selection in localStorage.
-- `de/` and `en/`: language-specific pages.
-- `css/style.css`: cinematic visual system and responsive layout.
-- `js/site.js`: mobile navigation and lightbox.
-- `assets/logo/war-circus-clan-logo.png`: selected clan wordmark source.
-- `assets/artworks/master-clown.png`: selected Master Clown artwork source.
-- `assets/previews/`: WebP preview versions. Original PNG files remain unchanged.
-- `legal/`: draft legal pages, not ready for publication.
+- `index.html` language redirect (German browser -> DE, otherwise EN; remembers no manual selection yet)
+- `de/` German pages
+- `en/` English pages
+- `assets/` approved initial logo and Master Clown artwork only
+- `css/`, `js/` shared styling and interactions
+- `legal/` separate legal notice and privacy template pages
 
 ## Before publication
-1. Insert the complete approved ABOUT THE CLAN copy (this starter contains only reliably recovered passages).
-2. Verify all THE CODE descriptions against the approved source text.
-3. Add the confirmed Spreadshop URL.
-4. Complete and legally review imprint and privacy information for the actual operator and hosting setup.
-5. Test on mobile, desktop, keyboard navigation and reduced-motion settings.
-6. Configure GitHub Pages and custom domain only after repository ownership and DNS are confirmed.
-7. Publish only after explicit owner approval.
+1. Add the official Spreadshop URL to the two shop pages and link the CTA.
+2. Complete the legal notice with the actual operator details.
+3. Review and complete the privacy information against the final GitHub Pages configuration and any external services.
+4. Verify the custom domain `war-circus-clan.de` availability and configure DNS only after registration.
+5. Check every page on mobile and desktop.
 
-## Assets
-Only two source assets are included, as requested: the WAR CIRCUS CLAN wordmark and MASTER CLOWN artwork. The original source PNGs are preserved.
+## Publish on GitHub Pages
+1. Open repository `wrcralfalpha/war-circus-clan-website`.
+2. Choose **Add file -> Upload files**.
+3. Upload the contents of this folder (not the enclosing folder) into the repository root.
+4. Commit to branch `main`.
+5. In **Settings -> Pages**, choose **Deploy from a branch**, branch `main`, folder `/ (root)`, then Save.
+6. GitHub Pages will show the generated public URL after deployment.
 
-English legal draft pages are located in `legal/en/`.
+## Notes
+- No external font service, analytics, advertising pixels or database are included.
+- The language redirect uses the browser language. A persistent manual language preference can be added in a later revision.
+- The gallery image is linked to its original file and has a dedicated download link. Native right-click context menu remains enabled.
+- Legal pages are clearly marked as incomplete templates. Do not publish them as final legal texts.
