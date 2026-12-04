@@ -7,9 +7,9 @@ document.addEventListener("DOMContentLoaded",()=>{
   document.querySelectorAll(".lang a").forEach(link=>{
     link.addEventListener("click",()=>{
       try {
-        const path=link.getAttribute("href")||"";
-        if(path.includes("/de/")) localStorage.setItem("wc-language","de");
-        if(path.includes("/en/")) localStorage.setItem("wc-language","en");
+        const label=(link.textContent||"").trim().toUpperCase();
+        if(label==="DE") localStorage.setItem("wc-language","de");
+        if(label==="EN") localStorage.setItem("wc-language","en");
       } catch(error) {}
     });
   });
