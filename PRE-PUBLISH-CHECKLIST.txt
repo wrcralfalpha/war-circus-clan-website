@@ -1,4 +1,4 @@
-WAR CIRCUS CLAN - PRE-PUBLICATION CHECKLIST
+WAR CIRCUS - PRE-PUBLICATION CHECKLIST
 
 TECHNICAL PREPARATION
 [x] Static bilingual site structure in repository root
@@ -25,3 +25,9 @@ GitHub repository is public. GitHub Pages is not enabled. The website is not yet
 Contact details are complete. Privacy notices describe the planned GitHub Pages setup. Final legal review and visual review remain outstanding.
 
 Only the approved initial Clan logo and Master Clown artwork are included. The Clan website is deliberately non-commercial. The separate WAR CIRCUS brand is not promoted here.
+
+
+GALLERY CHECK
+- Main navigation includes Gallery with Wallpaper and Poster subpages in German and English.
+- Upload and verify the final wallpaper and poster assets before publication.
+- Confirm the approved homepage background image is optimized for mobile and desktop.
