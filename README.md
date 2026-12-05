@@ -15,9 +15,10 @@ Static bilingual website (German / English), prepared for GitHub Pages.
 - `legal/` separate legal notice and privacy template pages
 
 ## Current state
-- The Clan website is non-commercial. No shop, sales links or commercial offers are included.
-- WAR CIRCUS remains a separate identity and is not promoted or sold through the Clan website.
-- GitHub Pages is not enabled. The site is not yet publicly deployed as a website.
+- The website represents the WAR CIRCUS Call of Duty: Mobile community.
+- A clearly separated external SHOP link points to the independent WAR CIRCUS Spreadshop. The shop opens in a new tab; its products and storefront are not embedded in the Clan website.
+- The gaming community and the independent streetwear shop remain distinct in their content and purpose.
+- GitHub Pages publication status must be checked in repository Settings -> Pages. The repository source alone does not confirm that the public website is deployed.
 - The legal pages now contain the operator's name, postal address, email address and telephone number. The privacy notices describe GitHub Pages IP logging and the browser language preference. A final legal review is still required before publication.
 - The repository is public, so all source files are publicly visible.
 
