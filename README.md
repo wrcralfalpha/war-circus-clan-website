@@ -39,5 +39,5 @@ Static bilingual website (German / English), prepared for GitHub Pages.
 ## Technical notes
 - No external font service, analytics, advertising pixels or database are included in the current website files.
 - The language preference is stored locally in the visitor's browser; if storage is blocked, the redirect falls back to the browser language.
-- The gallery image is linked to its original file and has a dedicated download link. Native right-click context menu remains enabled.
+- Gallery navigation is organized into Wallpaper and Poster categories. Category pages are ready for approved image uploads.
 - Only the approved initial Clan logo and Master Clown artwork are included.
