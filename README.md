@@ -10,7 +10,6 @@ Static bilingual website (German / English), prepared for GitHub Pages.
 - `index.html` detects the browser language and redirects to DE or EN; a manually selected language is remembered in the browser.
 - `de/` German pages, including Gallery, Wallpaper and Poster
 - `en/` English pages, including Gallery, Wallpapers and Posters
-- `en/` English pages
 - `assets/` approved initial Clan logo and Master Clown artwork only
 - `css/`, `js/` shared styling and interactions
 - `legal/` separate legal notice and privacy template pages
