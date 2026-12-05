@@ -17,8 +17,8 @@ nav a.active,nav a:hover{color:#fff}
 .lang{border:1px solid var(--line);padding:7px 10px;border-radius:2px;white-space:nowrap}
 .lang a{padding:0 4px}
 .lang .current{color:#fff;font-weight:bold}
-.hero{min-height:76vh;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;padding:90px 0 80px}
-.hero:before{content:"";position:absolute;width:min(760px,90vw);height:460px;top:5%;left:50%;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(83,96,55,.22),transparent 68%);filter:blur(12px);z-index:-1}
+.hero{min-height:76vh;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;padding:90px 0 80px;background-image:linear-gradient(180deg,rgba(5,7,5,.62),rgba(5,7,5,.42) 48%,rgba(5,7,5,.82)),url('../assets/WAR_CIRCUS_WEBSITE_SCHLACHTFELD_ZELT_2560x1440.jpg');background-size:cover;background-position:center center;background-repeat:no-repeat}
+.hero>.container{position:relative;z-index:1}\n.hero:before{content:"";position:absolute;width:min(760px,90vw);height:460px;top:5%;left:50%;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(83,96,55,.22),transparent 68%);filter:blur(12px);z-index:-1}
 .hero-logo{width:min(560px,88vw);max-height:430px;object-fit:contain;margin:0 auto 30px;filter:drop-shadow(0 18px 35px rgba(0,0,0,.8))}
 .eyebrow{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--olive-light)}
 h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:500;line-height:1.12}
