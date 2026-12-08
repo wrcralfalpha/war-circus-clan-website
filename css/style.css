@@ -1,4 +1,4 @@
-:root{--bg:#080a08;--panel:#111510;--olive:#727b55;--olive-light:#a0a88a;--red:#9f1d2b;--red2:#d12b3d;--text:#eeeae2;--muted:#a5a69a;--line:rgba(190,198,174,.17);--max:1180px}
+:root{--bg:#08090b;--panel:#111317;--olive:#78834d;--olive-light:#c2a15c;--red:#a51e2b;--red2:#d12b3d;--steel:#c5c9ce;--text:#e7e8e9;--muted:#aeb3ba;--line:rgba(190,198,205,.18);--max:1180px}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.65}
@@ -22,18 +22,18 @@ nav a.active,nav a:hover{color:#fff}
 .hero:before{content:"";position:absolute;width:min(760px,90vw);height:460px;top:5%;left:50%;transform:translateX(-50%);background:radial-gradient(ellipse,rgba(83,96,55,.22),transparent 68%);filter:blur(12px);z-index:-1}
 .hero-logo{width:min(560px,88vw);max-height:430px;object-fit:contain;margin:0 auto 30px;filter:drop-shadow(0 18px 35px rgba(0,0,0,.8))}
 .eyebrow{font-size:.72rem;letter-spacing:.32em;text-transform:uppercase;color:var(--olive-light)}
-h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:500;line-height:1.12}
+h1,h2,h3{font-family:Georgia,"Times New Roman",serif;font-weight:500;line-height:1.12;color:var(--steel);text-shadow:0 1px 10px rgba(0,0,0,.35)}
 h1{font-size:clamp(2.4rem,6vw,5.2rem);letter-spacing:.025em;margin:12px 0 18px}
 h2{font-size:clamp(2rem,4vw,3.2rem);margin:0 0 22px}
 h3{font-size:1.5rem}
-.lead{max-width:680px;margin:0 auto;color:#c4c6bb;font-size:1.08rem}
+.lead{max-width:680px;margin:0 auto;color:#c2c5ca;font-size:1.08rem}
 .actions{display:flex;justify-content:center;flex-wrap:wrap;gap:12px;margin-top:34px}
 .button{display:inline-flex;align-items:center;justify-content:center;min-height:46px;padding:0 22px;border:1px solid rgba(190,198,174,.35);font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;transition:.2s}
 .button.primary{background:#626d48;border-color:#626d48;color:white}
 .button:hover{background:#d7dacd;color:#111;border-color:#d7dacd}
 .section{padding:88px 0;border-top:1px solid var(--line)}
 .section-head{max-width:720px;margin-bottom:38px}
-.section-head p,.copy p{color:#b9bbae}
+.section-head p,.copy p{color:#b9bec5}
 .split{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center}
 .art-card{background:linear-gradient(145deg,#171b15,#0b0e0b);border:1px solid var(--line);padding:24px;box-shadow:0 25px 70px rgba(0,0,0,.5)}
 .art-card img{width:100%;max-height:520px;object-fit:contain}
