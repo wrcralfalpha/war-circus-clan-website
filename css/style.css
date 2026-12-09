@@ -151,3 +151,21 @@ body:after{
 .crew-tag{display:inline-block;padding:5px 9px;border:1px solid rgba(190,198,205,.18);color:#d0d4c9;font-size:.72rem;letter-spacing:.1em}
 .crew-note{margin:18px 0 0;color:var(--muted);font-size:.82rem}
 @media(max-width:760px){.crew-grid{grid-template-columns:1fr}.crew-card{min-height:210px;padding:24px}}
+
+
+/* Recruitment terminal */
+.recruitment-section{position:relative;background:linear-gradient(180deg,rgba(98,109,72,.07),rgba(7,9,7,.2) 55%,transparent)}
+.recruitment-heading{max-width:780px;margin:0 auto 38px;text-align:center}
+.recruitment-heading h2{margin:12px 0 18px}
+.recruitment-heading p{color:#b9bec5;font-size:1.02rem}
+.recruitment-steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.recruit-step{display:flex;gap:18px;min-height:180px;padding:24px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(25,30,23,.9),rgba(9,11,9,.96));box-shadow:0 16px 38px rgba(0,0,0,.2)}
+.recruit-number{flex:0 0 42px;color:var(--olive-light);font-family:Georgia,"Times New Roman",serif;font-size:2rem;line-height:1}
+.recruit-step h3{margin:0 0 12px;font-size:1.25rem}
+.recruit-step p{margin:0;color:#b9bec5;font-size:.9rem}
+.recruit-step strong{color:#e4e6dc}
+.recruitment-footer{max-width:780px;margin:32px auto 0;text-align:center;padding-top:24px;border-top:1px solid var(--line)}
+.recruitment-footer>p{color:#b9bec5}
+.recruitment-footer>p strong{color:#e4e6dc}
+.recruitment-footer .actions{margin-top:22px}
+@media(max-width:760px){.recruitment-steps{grid-template-columns:1fr}.recruit-step{min-height:0;padding:22px}.recruitment-heading{text-align:left}.recruitment-footer{text-align:left}}
