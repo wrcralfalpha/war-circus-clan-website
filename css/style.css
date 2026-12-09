@@ -42,6 +42,14 @@ h3{font-size:1.5rem}
 .copy p{margin:0 0 18px}
 .objective-art{width:min(840px,96vw);margin:0 auto 34px;padding:12px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(150,160,125,.07),rgba(8,10,8,.82));box-shadow:0 18px 42px rgba(0,0,0,.35)}
 .objective-art img{width:100%;height:auto;max-height:570px;object-fit:contain}
+
+.objective-art-link{display:block;position:relative;text-decoration:none;color:var(--text);cursor:zoom-in}
+.objective-art-link img{display:block}
+.objective-art-link span{display:block;margin-top:10px;text-align:center;font-size:.68rem;letter-spacing:.18em;color:var(--muted)}
+.objective-art-lightbox{display:none;position:fixed;inset:0;z-index:9999;background:rgba(0,0,0,.94);align-items:center;justify-content:center;padding:5vh 3vw}
+.objective-art-lightbox:target{display:flex}
+.objective-art-lightbox img{display:block;max-width:94vw;max-height:90vh;width:auto;height:auto;object-fit:contain;box-shadow:0 20px 70px rgba(0,0,0,.7)}
+.objective-art-close{position:absolute;top:18px;right:26px;color:#fff;text-decoration:none;font-size:42px;line-height:1;z-index:2}
 .code-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .code-item{padding:26px;border:1px solid var(--line);background:rgba(150,160,125,.035)}
 .code-item .num{font-size:.7rem;letter-spacing:.2em;color:var(--olive-light)}
