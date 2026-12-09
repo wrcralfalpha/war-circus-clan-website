@@ -169,3 +169,21 @@ body:after{
 .recruitment-footer>p strong{color:#e4e6dc}
 .recruitment-footer .actions{margin-top:22px}
 @media(max-width:760px){.recruitment-steps{grid-template-columns:1fr}.recruit-step{min-height:0;padding:22px}.recruitment-heading{text-align:left}.recruitment-footer{text-align:left}}
+
+
+/* Consistent spacing and readable content rhythm across all pages */
+h1,h2,h3{scroll-margin-top:110px}
+h1{margin-bottom:24px}
+h2{margin-bottom:26px}
+h3{margin-top:0;margin-bottom:14px}
+p{margin-top:0;margin-bottom:1.15em}
+p:last-child{margin-bottom:0}
+h1+p,h2+p,h3+p{margin-top:0}
+.section-head{margin-bottom:44px}
+.section-head p{margin-bottom:16px}
+.copy h2,.copy h3{margin-top:30px;margin-bottom:16px}
+.copy p+p{margin-top:18px}
+.page-hero .lead{margin-top:0}
+.crew-card .crew-role{margin-top:24px;margin-bottom:10px}
+.crew-card h3{margin:0 0 12px}
+.crew-card p{margin-bottom:20px}
