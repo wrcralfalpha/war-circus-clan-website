@@ -292,3 +292,51 @@ h1+p,h2+p,h3+p{margin-top:0}
 @media(prefers-reduced-motion:reduce){
   .landing-hero:after{animation:none!important}
 }
+
+
+/* WAR CIRCUS landingpage: restrained radar sweep */
+.radar-scan{
+  position:absolute;
+  z-index:0;
+  top:50%;
+  right:8%;
+  width:clamp(230px,31vw,410px);
+  aspect-ratio:1;
+  border:1px solid rgba(174,184,191,.12);
+  border-radius:50%;
+  pointer-events:none;
+  opacity:.34;
+  transform:translateY(-50%);
+  background:
+    radial-gradient(circle,transparent 0 24%,rgba(174,184,191,.10) 24.2% 24.5%,transparent 24.8% 49%,rgba(174,184,191,.09) 49.2% 49.5%,transparent 49.8% 74%,rgba(174,184,191,.08) 74.2% 74.5%,transparent 74.8%),
+    conic-gradient(from 0deg,transparent 0deg 300deg,rgba(120,131,77,.015) 320deg,rgba(164,178,112,.17) 350deg,rgba(164,178,112,.025) 360deg);
+  box-shadow:inset 0 0 35px rgba(120,131,77,.035),0 0 45px rgba(120,131,77,.035);
+  animation:wcRadarSweep 32s linear infinite;
+}
+.radar-scan:before,.radar-scan:after{
+  content:"";
+  position:absolute;
+  pointer-events:none;
+}
+.radar-scan:before{
+  left:50%;top:0;bottom:0;width:1px;
+  background:linear-gradient(180deg,rgba(174,184,191,.10),transparent 48%,rgba(174,184,191,.10));
+}
+.radar-scan:after{
+  width:5px;height:5px;right:24%;top:31%;
+  border-radius:50%;
+  background:rgba(165,30,43,.65);
+  box-shadow:0 0 8px 2px rgba(165,30,43,.18);
+  animation:wcRadarSignal 5.5s ease-in-out infinite;
+}
+@keyframes wcRadarSweep{to{rotate:360deg}}
+@keyframes wcRadarSignal{
+  0%,100%{opacity:.28;box-shadow:0 0 5px 1px rgba(165,30,43,.12)}
+  50%{opacity:.78;box-shadow:0 0 11px 3px rgba(165,30,43,.28)}
+}
+@media(max-width:760px){
+  .radar-scan{width:260px;right:-78px;top:48%;opacity:.22}
+}
+@media(prefers-reduced-motion:reduce){
+  .radar-scan,.radar-scan:after{animation:none!important}
+}
