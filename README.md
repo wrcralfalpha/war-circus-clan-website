@@ -4,7 +4,7 @@ Static bilingual website (German / English), prepared for GitHub Pages.
 
 ## Identity
 - Public-facing name: WAR CIRCUS
-- Gaming focus: Call of Duty: Mobile
+- Gaming focus: CoDM
 
 ## Structure
 - `index.html` detects the browser language and redirects to DE or EN; a manually selected language is remembered in the browser.
@@ -15,7 +15,7 @@ Static bilingual website (German / English), prepared for GitHub Pages.
 - `legal/` separate legal notice and privacy template pages
 
 ## Current state
-- The website represents the WAR CIRCUS Call of Duty: Mobile community.
+- The website represents the WAR CIRCUS CoDM community.
 - A clearly separated external SHOP link points to the independent WAR CIRCUS Spreadshop. The shop opens in a new tab; its products and storefront are not embedded in the Clan website.
 - The gaming community and the independent streetwear shop remain distinct in their content and purpose.
 - GitHub Pages publication status must be checked in repository Settings -> Pages. The repository source alone does not confirm that the public website is deployed.
