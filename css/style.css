@@ -251,3 +251,9 @@ h1+p,h2+p,h3+p{margin-top:0}
 .crew-card-copy .crew-role{margin-top:16px}
 @media(max-width:760px){.crew-card-leader{grid-template-columns:104px minmax(0,1fr);gap:18px}.crew-portrait{width:104px;height:104px}}
 @media(max-width:420px){.crew-card-leader{grid-template-columns:1fr}.crew-portrait{width:124px;height:124px}}
+
+/* Clan Code emblems */
+.code-item-heading{display:flex;align-items:center;gap:14px;min-height:58px;margin-bottom:8px}
+.code-emblem{width:58px;height:58px;object-fit:contain;flex:0 0 58px;filter:drop-shadow(0 3px 8px rgba(0,0,0,.35))}
+.code-item-heading .num{display:block}
+@media(max-width:760px){.code-emblem{width:52px;height:52px;flex-basis:52px}}
