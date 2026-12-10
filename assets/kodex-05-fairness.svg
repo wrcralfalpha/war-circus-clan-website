@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" role="img" aria-labelledby="title desc">
+  <title id="title">05 Fairness</title>
+  <desc id="desc">A steel-grey unit shield with balanced service bars and a central contribution mark, symbolising fair participation.</desc>
+  <path d="M60 7 101 22v31c0 27-16 46-41 60C35 99 19 80 19 53V22Z" fill="#111317" fill-opacity=".72" stroke="#aeb8bf" stroke-width="2.5"/>
+  <path d="M60 17 91 28v25c0 20-11 35-31 47-20-12-31-27-31-47V28Z" fill="none" stroke="#aeb8bf" stroke-opacity=".28" stroke-width="1"/>
+  <path d="M37 43h16v7H37zM67 43h16v7H67zM37 57h16v7H37zM67 57h16v7H67z" fill="#c5c9ce"/>
+  <path d="m53 59 5 5 10-13" fill="none" stroke="#a51e2b" stroke-width="3" stroke-linecap="square" stroke-linejoin="miter"/>
+  <path d="M40 77h40" fill="none" stroke="#aeb8bf" stroke-width="2"/>
+  <path d="M43 34h34" fill="none" stroke="#aeb8bf" stroke-opacity=".65" stroke-width="1.5"/>
+</svg>
