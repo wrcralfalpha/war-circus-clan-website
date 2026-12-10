@@ -262,3 +262,33 @@ h1+p,h2+p,h3+p{margin-top:0}
 .code-emblem{width:58px;height:58px;object-fit:contain;flex:0 0 58px;filter:drop-shadow(0 3px 8px rgba(0,0,0,.35))}
 .code-item-heading .num{display:block}
 @media(max-width:760px){.code-emblem{width:52px;height:52px;flex-basis:52px}}
+
+
+/* WAR CIRCUS landingpage: restrained drifting dust particles */
+.landing-hero{isolation:isolate}
+.landing-hero:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  z-index:0;
+  pointer-events:none;
+  opacity:.16;
+  background-image:
+    radial-gradient(circle,rgba(210,216,198,.72) 0 1px,transparent 1.7px),
+    radial-gradient(circle,rgba(174,184,191,.55) 0 1px,transparent 1.8px),
+    radial-gradient(circle,rgba(164,178,112,.48) 0 .8px,transparent 1.6px);
+  background-size:173px 191px,257px 229px,311px 283px;
+  background-position:18px 34px,91px 112px,145px 61px;
+  animation:wcDustDrift 42s linear infinite;
+}
+.landing-hero>.container{z-index:1}
+@keyframes wcDustDrift{
+  from{transform:translate3d(0,0,0)}
+  to{transform:translate3d(-38px,-54px,0)}
+}
+@media(max-width:760px){
+  .landing-hero:after{opacity:.11;animation-duration:58s}
+}
+@media(prefers-reduced-motion:reduce){
+  .landing-hero:after{animation:none!important}
+}
