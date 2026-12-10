@@ -340,3 +340,49 @@ h1+p,h2+p,h3+p{margin-top:0}
 @media(prefers-reduced-motion:reduce){
   .radar-scan,.radar-scan:after{animation:none!important}
 }
+
+
+/* Visibility correction: fog and radar must remain visible on desktop and mobile */
+.landing-hero{isolation:isolate;overflow:hidden}
+.landing-hero .fog-layer{
+  position:absolute;inset:-12% -8%;z-index:0;pointer-events:none;
+  opacity:.58;filter:blur(24px);
+  background:
+    radial-gradient(ellipse at 18% 68%,rgba(166,174,151,.22) 0%,rgba(126,139,112,.12) 24%,transparent 48%),
+    radial-gradient(ellipse at 78% 30%,rgba(155,164,143,.19) 0%,rgba(111,126,101,.10) 27%,transparent 51%),
+    radial-gradient(ellipse at 52% 92%,rgba(135,147,125,.17) 0%,transparent 42%);
+  transform:translate3d(-2%,0,0) scale(1.04);
+  animation:wcFogVisibilityDrift 24s ease-in-out infinite alternate;
+}
+@keyframes wcFogVisibilityDrift{
+  0%{transform:translate3d(-3%,1%,0) scale(1.02);opacity:.42}
+  50%{transform:translate3d(2%,-2%,0) scale(1.09);opacity:.68}
+  100%{transform:translate3d(-1%,-1%,0) scale(1.05);opacity:.52}
+}
+.landing-hero .radar-scan{
+  z-index:0;top:48%;right:5%;
+  width:clamp(250px,34vw,440px);
+  opacity:.48;
+  border-color:rgba(190,198,205,.22);
+  box-shadow:inset 0 0 48px rgba(120,131,77,.08),0 0 55px rgba(120,131,77,.09);
+}
+.landing-hero .radar-scan:before{
+  background:linear-gradient(180deg,rgba(190,198,205,.22),transparent 48%,rgba(190,198,205,.22));
+}
+.landing-hero .radar-scan:after{
+  width:7px;height:7px;background:rgba(209,43,61,.9);
+  box-shadow:0 0 12px 4px rgba(209,43,61,.32);
+}
+.landing-hero>.container{z-index:2}
+.landing-hero:after{z-index:1;opacity:.22}
+@media(max-width:760px){
+  .landing-hero .fog-layer{inset:-8% -18%;opacity:.62;filter:blur(20px)}
+  .landing-hero .radar-scan{
+    width:min(78vw,310px);right:3%;top:19%;
+    opacity:.42;transform:none;
+  }
+  .landing-hero:after{opacity:.17}
+}
+@media(prefers-reduced-motion:reduce){
+  .landing-hero .fog-layer{animation:none!important}
+}
