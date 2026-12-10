@@ -258,3 +258,12 @@ h1+p,h2+p,h3+p{margin-top:0}
 .war-week strong{font-size:.75rem;letter-spacing:.15em;color:#d0b77f}
 .war-week span{font-size:.9rem;color:#b9bec5}
 @media(max-width:600px){.league-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.war-week{grid-template-columns:1fr}}
+
+
+/* Ring Crew profile portrait */
+.crew-card-leader{display:grid;grid-template-columns:132px minmax(0,1fr);align-items:center;gap:24px}
+.crew-portrait{width:132px;height:132px;object-fit:cover;object-position:center;border:1px solid rgba(194,161,92,.42);background:#080a08;box-shadow:0 12px 30px rgba(0,0,0,.4)}
+.crew-card-copy{position:relative;z-index:1;min-width:0}
+.crew-card-copy .crew-role{margin-top:16px}
+@media(max-width:760px){.crew-card-leader{grid-template-columns:104px minmax(0,1fr);gap:18px}.crew-portrait{width:104px;height:104px}}
+@media(max-width:420px){.crew-card-leader{grid-template-columns:1fr}.crew-portrait{width:124px;height:124px}}
