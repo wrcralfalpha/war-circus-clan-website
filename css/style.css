@@ -450,3 +450,10 @@ nav a[href="recruitment.html"]:before{content:"";position:absolute;left:0;bottom
 @media(prefers-reduced-motion:reduce){
   .landing-hero .fog-layer,.landing-hero .fog-layer:before,.landing-hero .fog-layer:after,.landing-hero .radar-scan:after{animation:none!important}
 }
+
+
+/* 11 Dec 2026: uploaded WrC crown wordmark in the site navigation */
+.brand{flex:0 0 auto;gap:0}
+.brand img{width:106px;height:62px;object-fit:contain}
+.brand span{display:none}
+@media(max-width:760px){.brand img{width:84px;height:52px}}
