@@ -514,3 +514,13 @@ nav a[href="recruitment.html"]:before{content:"";position:absolute;left:0;bottom
 @media(max-width:760px){
   .landing-hero .radar-scan{filter:brightness(1.15)!important}
 }
+
+
+/* Wallpaper and poster gallery */
+.wallpaper-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px}
+.wallpaper-card{border:1px solid var(--line);background:linear-gradient(145deg,rgba(95,105,73,.10),rgba(8,10,8,.96));padding:14px}
+.wallpaper-card img{display:block;width:100%;height:340px;object-fit:contain;background:#070907}
+.wallpaper-card h3{margin:16px 0 6px;font-size:.95rem;letter-spacing:.12em}
+.wallpaper-card p{color:#b9bbae;font-size:.82rem;margin:0 0 14px}
+.wallpaper-card .button{display:inline-flex}
+@media(max-width:760px){.wallpaper-grid{grid-template-columns:1fr}.wallpaper-card img{height:300px}}
