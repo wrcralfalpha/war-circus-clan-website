@@ -415,3 +415,38 @@ nav a[href="recruitment.html"]:before{content:"";position:absolute;left:0;bottom
 @media(max-width:760px){.landing-hero .fog-layer{inset:-20% -25%;opacity:1!important;filter:blur(12px) saturate(.8)!important}.landing-hero .fog-layer:before{filter:blur(18px)}.landing-hero .fog-layer:after{filter:blur(22px)}}
 @media(prefers-reduced-motion:reduce){.landing-hero .fog-layer,.landing-hero .fog-layer:before,.landing-hero .fog-layer:after{animation:none!important}}
 .philosophy-section .copy{max-width:900px}.philosophy-section .code-grid{margin-top:34px}.philosophy-section .code-item{min-height:220px}
+
+
+/* 12 Dec 2026: reduce fog brightness by 30% and rotate only the radar sweep */
+.landing-hero .fog-layer{opacity:.7!important;animation:wcHeavyFogDriftReduced 16s ease-in-out infinite alternate!important}
+.landing-hero .fog-layer:before,.landing-hero .fog-layer:after{animation-name:wcHeavyFogLayerDrift!important}
+@keyframes wcHeavyFogDriftReduced{
+  0%{transform:translate3d(-5%,2%,0) scale(1.02);opacity:.434}
+  50%{transform:translate3d(3%,-3%,0) scale(1.13);opacity:.7}
+  100%{transform:translate3d(-2%,-1%,0) scale(1.06);opacity:.532}
+}
+@keyframes wcHeavyFogLayerDrift{
+  0%{transform:translate3d(-5%,2%,0) scale(1.02)}
+  50%{transform:translate3d(3%,-3%,0) scale(1.13)}
+  100%{transform:translate3d(-2%,-1%,0) scale(1.06)}
+}
+.landing-hero .radar-scan{
+  animation:none!important;
+  background:radial-gradient(circle,transparent 0 24%,rgba(174,184,191,.10) 24.2% 24.5%,transparent 24.8% 49%,rgba(174,184,191,.09) 49.2% 49.5%,transparent 49.8% 74%,rgba(174,184,191,.08) 74.2% 74.5%,transparent 74.8%);
+}
+.landing-hero .radar-scan:after{
+  content:"";
+  position:absolute;
+  inset:0;
+  top:0;right:0;
+  width:auto;height:auto;
+  border-radius:50%;
+  pointer-events:none;
+  background:conic-gradient(from 0deg,transparent 0deg 300deg,rgba(164,178,112,.025) 320deg,rgba(164,178,112,.17) 350deg,rgba(164,178,112,.025) 360deg);
+  box-shadow:none;
+  transform-origin:50% 50%;
+  animation:wcRadarSweep 32s linear infinite;
+}
+@media(prefers-reduced-motion:reduce){
+  .landing-hero .fog-layer,.landing-hero .fog-layer:before,.landing-hero .fog-layer:after,.landing-hero .radar-scan:after{animation:none!important}
+}
