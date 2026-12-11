@@ -524,3 +524,6 @@ nav a[href="recruitment.html"]:before{content:"";position:absolute;left:0;bottom
 .wallpaper-card p{color:#b9bbae;font-size:.82rem;margin:0 0 14px}
 .wallpaper-card .button{display:inline-flex}
 @media(max-width:760px){.wallpaper-grid{grid-template-columns:1fr}.wallpaper-card img{height:300px}}
+
+/* Keep the final Merchandise submenu inside the viewport. */
+.merchandise-dropdown .dropdown-menu{left:auto;right:0}
