@@ -386,3 +386,22 @@ h1+p,h2+p,h3+p{margin-top:0}
 @media(prefers-reduced-motion:reduce){
   .landing-hero .fog-layer{animation:none!important}
 }
+
+
+/* 11 Dec 2026: requested layout and navigation refinements */
+nav a[href="recruitment.html"]{position:relative;display:inline-block;color:#f0e9df;padding:8px 11px;border:1px solid rgba(165,30,43,.48);background:linear-gradient(100deg,rgba(165,30,43,.16),rgba(165,30,43,.035));text-shadow:0 0 12px rgba(209,43,61,.25);animation:wcRecruitmentSignal 3.2s ease-in-out infinite}
+nav a[href="recruitment.html"]:before{content:"";position:absolute;left:0;bottom:-1px;height:1px;width:100%;background:linear-gradient(90deg,transparent,rgba(209,43,61,.95),transparent);transform-origin:center;animation:wcRecruitmentLine 2.6s ease-in-out infinite}
+@keyframes wcRecruitmentSignal{0%,100%{border-color:rgba(165,30,43,.34);box-shadow:0 0 0 rgba(209,43,61,0)}50%{border-color:rgba(209,43,61,.82);box-shadow:0 0 16px rgba(165,30,43,.18)}}
+@keyframes wcRecruitmentLine{0%,100%{opacity:.35;transform:scaleX(.45)}50%{opacity:1;transform:scaleX(1)}}
+@media(prefers-reduced-motion:reduce){nav a[href="recruitment.html"],nav a[href="recruitment.html"]:before{animation:none!important}}
+.landing-hero .fog-layer{opacity:.94;filter:blur(30px) saturate(.82);background:radial-gradient(ellipse at 12% 72%,rgba(190,198,177,.34) 0%,rgba(151,164,137,.23) 19%,rgba(112,128,100,.12) 38%,transparent 57%),radial-gradient(ellipse at 82% 32%,rgba(180,190,169,.30) 0%,rgba(139,153,124,.20) 22%,rgba(103,120,93,.11) 42%,transparent 60%),radial-gradient(ellipse at 48% 96%,rgba(165,178,151,.27) 0%,rgba(118,135,105,.16) 26%,transparent 52%),radial-gradient(ellipse at 50% 48%,rgba(145,157,133,.13) 0%,transparent 62%);animation:wcFogVisibilityDrift 19s ease-in-out infinite alternate}
+.landing-hero .fog-layer:before{content:"";position:absolute;inset:8% -5%;background:radial-gradient(ellipse at 28% 42%,rgba(195,202,183,.22),transparent 34%),radial-gradient(ellipse at 68% 66%,rgba(163,176,150,.20),transparent 38%);filter:blur(38px);animation:wcFogVisibilityDrift 27s ease-in-out infinite alternate-reverse}
+@media(max-width:760px){.landing-hero .fog-layer{opacity:1;filter:blur(24px) saturate(.9)}.landing-hero .fog-layer:before{filter:blur(30px)}}
+@media(prefers-reduced-motion:reduce){.landing-hero .fog-layer:before{animation:none!important}}
+.about-code-only .code-grid{grid-template-columns:minmax(0,1fr);max-width:980px;gap:18px}
+.about-code-only .code-item-emblem{padding:30px 34px}
+.about-code-only .code-item-emblem p{max-width:850px}
+.about-code-only .code-item-heading{margin-bottom:14px}
+.overview-section{border-top:1px solid var(--line);background:linear-gradient(180deg,rgba(98,109,72,.055),transparent 75%)}
+.overview-section .section-head{max-width:760px}
+@media(max-width:760px){.about-code-only .code-item-emblem{padding:22px}}
