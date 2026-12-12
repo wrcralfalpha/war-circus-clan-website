@@ -527,3 +527,78 @@ nav a[href="recruitment.html"]:before{content:"";position:absolute;left:0;bottom
 
 /* Keep the final Merchandise submenu inside the viewport. */
 .merchandise-dropdown .dropdown-menu{left:auto;right:0}
+
+
+/* 12 Dec 2026: cinematic abstract military atmosphere for the landing hero */
+.landing-hero{
+  background-color:#10130f;
+  background-image:
+    radial-gradient(ellipse at 50% 34%,rgba(117,130,103,.22) 0%,rgba(74,86,72,.13) 27%,transparent 62%),
+    radial-gradient(ellipse at 12% 18%,rgba(157,166,153,.12) 0%,transparent 36%),
+    radial-gradient(ellipse at 88% 76%,rgba(111,126,116,.15) 0%,transparent 39%),
+    linear-gradient(118deg,#171b17 0%,#101510 34%,#171c19 58%,#090c0a 100%);
+}
+.landing-hero:before{
+  z-index:0;
+  width:100%;height:100%;top:0;left:0;transform:none;
+  filter:none;
+  background:
+    radial-gradient(ellipse at 50% 50%,transparent 0 25%,rgba(4,7,5,.18) 72%,rgba(3,5,4,.54) 100%),
+    repeating-radial-gradient(ellipse at 78% 36%,transparent 0 42px,rgba(190,198,181,.045) 43px,transparent 45px,transparent 78px),
+    linear-gradient(112deg,transparent 0 28%,rgba(183,192,178,.045) 39%,transparent 51%),
+    linear-gradient(25deg,transparent 0 54%,rgba(155,168,150,.055) 66%,transparent 78%);
+  opacity:1;
+}
+.landing-hero .fog-layer{
+  inset:-22% -14%;
+  opacity:.76;
+  filter:blur(30px);
+  background:
+    radial-gradient(ellipse at 14% 56%,rgba(176,185,168,.23) 0%,rgba(132,147,132,.13) 22%,transparent 48%),
+    radial-gradient(ellipse at 82% 24%,rgba(164,175,166,.20) 0%,rgba(116,132,123,.12) 25%,transparent 50%),
+    radial-gradient(ellipse at 58% 88%,rgba(143,157,144,.19) 0%,rgba(100,115,105,.08) 25%,transparent 49%),
+    radial-gradient(ellipse at 38% 18%,rgba(125,139,126,.13) 0%,transparent 42%);
+  animation:wcAbstractFog 30s ease-in-out infinite alternate;
+}
+@keyframes wcAbstractFog{
+  0%{transform:translate3d(-3%,1%,0) scale(1.02);opacity:.52}
+  50%{transform:translate3d(2%,-2%,0) scale(1.10);opacity:.82}
+  100%{transform:translate3d(-1%,-1%,0) scale(1.05);opacity:.64}
+}
+.landing-hero .radar-scan{
+  opacity:.50;
+  border-color:rgba(204,214,207,.30);
+  background:
+    radial-gradient(circle,transparent 0 24%,rgba(204,214,207,.16) 24.2% 24.5%,transparent 24.8% 49%,rgba(204,214,207,.14) 49.2% 49.5%,transparent 49.8% 74%,rgba(204,214,207,.12) 74.2% 74.5%,transparent 74.8%),
+    conic-gradient(from 0deg,transparent 0deg 300deg,rgba(120,139,105,.025) 320deg,rgba(177,196,155,.22) 350deg,rgba(177,196,155,.035) 360deg);
+  box-shadow:inset 0 0 52px rgba(151,171,139,.10),0 0 65px rgba(151,171,139,.12);
+}
+.landing-hero .radar-scan:before{
+  background:linear-gradient(180deg,rgba(210,220,211,.30),transparent 48%,rgba(210,220,211,.30));
+}
+.landing-hero:after{
+  opacity:.25;
+  background-image:
+    radial-gradient(circle,rgba(225,231,219,.82) 0 1px,transparent 1.8px),
+    radial-gradient(circle,rgba(174,190,181,.62) 0 1px,transparent 1.9px),
+    radial-gradient(circle,rgba(164,178,142,.56) 0 .8px,transparent 1.7px);
+}
+@media(max-width:760px){
+  .landing-hero{
+    background-image:
+      radial-gradient(ellipse at 52% 28%,rgba(117,130,103,.23) 0%,transparent 58%),
+      radial-gradient(ellipse at 10% 70%,rgba(157,166,153,.13) 0%,transparent 42%),
+      linear-gradient(145deg,#171b17 0%,#101510 48%,#090c0a 100%);
+  }
+  .landing-hero:before{
+    background:
+      radial-gradient(ellipse at 50% 40%,transparent 0 22%,rgba(4,7,5,.20) 72%,rgba(3,5,4,.48) 100%),
+      repeating-radial-gradient(ellipse at 82% 24%,transparent 0 34px,rgba(190,198,181,.045) 35px,transparent 37px,transparent 66px),
+      linear-gradient(112deg,transparent 0 28%,rgba(183,192,178,.045) 43%,transparent 58%);
+  }
+  .landing-hero .fog-layer{opacity:.72;filter:blur(24px)}
+  .landing-hero .radar-scan{opacity:.46}
+}
+@media(prefers-reduced-motion:reduce){
+  .landing-hero .fog-layer{animation:none!important}
+}
