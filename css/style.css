@@ -602,3 +602,36 @@ nav a[href="recruitment.html"]:before{content:"";position:absolute;left:0;bottom
 @media(prefers-reduced-motion:reduce){
   .landing-hero .fog-layer{animation:none!important}
 }
+
+
+/* 12 Dec 2026: darker landing background, restrained fog, radar stays legible */
+.landing-hero{
+  background-color:#080b09!important;
+  background-image:
+    radial-gradient(ellipse at 50% 34%,rgba(75,88,68,.12) 0%,rgba(43,53,43,.07) 28%,transparent 62%),
+    radial-gradient(ellipse at 12% 18%,rgba(91,101,91,.055) 0%,transparent 36%),
+    radial-gradient(ellipse at 88% 76%,rgba(57,69,62,.075) 0%,transparent 39%),
+    linear-gradient(118deg,#0b0f0c 0%,#080c09 34%,#0c100d 58%,#050705 100%)!important;
+}
+.landing-hero:before{
+  background:
+    radial-gradient(ellipse at 50% 50%,transparent 0 20%,rgba(2,4,3,.34) 66%,rgba(1,2,2,.76) 100%),
+    repeating-radial-gradient(ellipse at 78% 36%,transparent 0 42px,rgba(170,180,164,.025) 43px,transparent 45px,transparent 78px),
+    linear-gradient(112deg,transparent 0 28%,rgba(150,162,146,.022) 39%,transparent 51%),
+    linear-gradient(25deg,transparent 0 54%,rgba(135,148,132,.025) 66%,transparent 78%)!important;
+}
+.landing-hero .fog-layer{
+  opacity:.44!important;
+  filter:blur(34px) saturate(.55)!important;
+}
+.landing-hero .fog-layer:before,.landing-hero .fog-layer:after{opacity:.52!important}
+.landing-hero:after{opacity:.16!important}
+@media(max-width:760px){
+  .landing-hero{
+    background-image:
+      radial-gradient(ellipse at 52% 28%,rgba(75,88,68,.13) 0%,transparent 58%),
+      radial-gradient(ellipse at 10% 70%,rgba(91,101,91,.06) 0%,transparent 42%),
+      linear-gradient(145deg,#0b0f0c 0%,#080c09 48%,#050705 100%)!important;
+  }
+  .landing-hero .fog-layer{opacity:.40!important;filter:blur(28px) saturate(.58)!important}
+}
