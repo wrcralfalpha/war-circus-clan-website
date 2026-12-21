@@ -1088,3 +1088,11 @@ footer{background:rgba(4,5,7,.55);border-top:1px solid rgba(181,31,43,.32);color
 .team-page-hero{padding-bottom:58px}
 @media(max-width:900px){.team-level-grid{grid-template-columns:1fr;max-width:620px}.team-level-card{display:grid;grid-template-columns:30% 1fr;align-items:center;gap:20px;text-align:left}.team-level-card img{width:100%;max-width:110px;margin:0 auto}.team-level-copy{border-top:0;border-left:1px solid rgba(190,198,205,.14);padding:10px 0 10px 20px}}
 @media(max-width:600px){.leadership-grid{grid-template-columns:1fr}.team-level-card{grid-template-columns:1fr;text-align:center}.team-level-card img{width:30%;max-width:100px}.team-level-copy{border-left:0;border-top:1px solid rgba(190,198,205,.14);padding:16px 0 0}.team-level-card p{text-align:left}}
+
+/* WAR CIRCUS leadership emblems and enlarged team badges */
+.leadership-emblem{display:block;width:clamp(110px,18%,180px);height:auto;max-height:150px;object-fit:contain;margin:0 auto 18px;filter:drop-shadow(0 8px 13px rgba(0,0,0,.42))}
+.ring-crew-emblem-wrap{display:flex;justify-content:center;align-items:center;padding:12px 0 22px}
+.ring-crew-emblem{display:block;width:clamp(130px,22%,210px);height:auto;max-height:170px;object-fit:contain;filter:drop-shadow(0 8px 13px rgba(0,0,0,.42))}
+.team-level-card img{width:39%;max-height:146px}
+@media(max-width:900px){.team-level-card img{width:100%;max-width:143px}}
+@media(max-width:600px){.team-level-card img{width:39%;max-width:130px}.leadership-emblem{width:42%;max-width:150px}.ring-crew-emblem{width:42%;max-width:160px}}
