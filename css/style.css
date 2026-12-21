@@ -1019,3 +1019,26 @@ footer{background:rgba(4,5,7,.55);border-top:1px solid rgba(181,31,43,.32);color
 .overview-card>*{position:relative;z-index:1}
 .ops-panel:first-child{background-image:linear-gradient(145deg,rgba(27,31,37,.97),rgba(8,10,13,.98)),url("../assets/warroom-insignia.svg");background-repeat:no-repeat;background-position:center,right -55px bottom -70px;background-size:auto,220px}
 @media(max-width:760px){.hero:before,.page-hero:before{background-position:95% 20%;background-size:230px;opacity:.08}.overview-card,.code-item,.crew-card,.recruit-step,.war-panel{background-size:auto,130px}}
+
+
+/* START PAGE: logo higher, radar reduced to a background detail */
+.landing-hero{padding-top:48px;padding-bottom:72px}
+.landing-hero>.container{transform:translateY(-28px)}
+.landing-hero .hero-logo{width:min(500px,82vw);max-height:350px;margin-bottom:18px}
+.landing-hero .radar-scan{width:clamp(170px,20vw,260px);right:5%;opacity:.11}
+.landing-ops .radar-graphic{width:min(100%,126px);opacity:.42}
+.landing-ops .ops-radar{grid-template-columns:minmax(100px,.42fr) 1fr;gap:18px}
+.landing-ops .radar-graphic:before{opacity:.55}
+.landing-ops .radar-graphic:after{width:5px;height:5px;box-shadow:0 0 7px rgba(237,51,67,.4)}
+.landing-ops .radar-core{box-shadow:0 0 9px rgba(237,51,67,.35)}
+@media(max-width:760px){
+ .landing-hero{padding-top:34px;padding-bottom:52px}
+ .landing-hero>.container{transform:translateY(-18px)}
+ .landing-hero .hero-logo{width:min(420px,86vw);max-height:255px;margin-bottom:15px}
+ .landing-hero .radar-scan{width:150px;right:-72px;top:42%;opacity:.07}
+ .landing-ops .ops-radar{grid-template-columns:1fr;gap:10px}
+ .landing-ops .radar-graphic{width:92px;opacity:.3}
+}
+@media(prefers-reduced-motion:reduce){
+ .landing-hero .radar-scan{animation:none}
+}
