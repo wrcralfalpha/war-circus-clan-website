@@ -635,3 +635,53 @@ nav a[href="recruitment.html"]:before{content:"";position:absolute;left:0;bottom
   }
   .landing-hero .fog-layer{opacity:.40!important;filter:blur(28px) saturate(.58)!important}
 }
+
+
+/* Clan War Division */
+.war-hero{min-height:44vh;text-align:left;background:radial-gradient(ellipse at 75% 30%,rgba(165,30,43,.16),transparent 42%),linear-gradient(180deg,#0b0d0e,#08090b)}
+.war-hero .container{width:min(var(--max),calc(100% - 44px))}
+.war-hero h1{font-size:clamp(2.6rem,6vw,5rem);margin:14px 0}
+.war-stamp{display:inline-block;margin-top:30px;padding:8px 13px;border:1px solid rgba(165,30,43,.55);color:#d7a1a5;font-size:.68rem;letter-spacing:.2em}
+.war-report{background:linear-gradient(180deg,rgba(165,30,43,.055),transparent 75%)}
+.war-report-head{display:grid;grid-template-columns:1fr 170px;gap:35px;align-items:center}
+.war-report-head h2{margin:12px 0;font-size:clamp(2rem,4vw,3.3rem)}
+.war-lead{max-width:760px;color:#b9bec5}
+.war-result{border:1px solid rgba(165,30,43,.5);padding:20px;text-align:center;background:rgba(165,30,43,.07)}
+.war-result span,.war-result b{display:block;font-size:.62rem;letter-spacing:.18em;color:#c5a5a8}
+.war-result strong{display:block;font:500 4rem Georgia,serif;color:#d4d7da;line-height:1.15}
+.war-result sup{font:600 .85rem Arial;color:#c65a64}
+.war-stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:38px 0}
+.war-stats article,.war-panel{padding:23px;border:1px solid var(--line);background:linear-gradient(145deg,rgba(120,130,140,.07),rgba(8,10,12,.9))}
+.war-stats span{display:block;color:var(--steel-accent);font-size:.64rem;letter-spacing:.16em}
+.war-stats strong{display:block;margin-top:8px;font:500 clamp(1.7rem,3vw,2.4rem) Georgia,serif;color:#e3e5e7}
+.war-section-label,.war-bar-legend{display:flex;justify-content:space-between;gap:15px;color:#b9bec5;font-size:.75rem}
+.war-section-label{margin-bottom:10px;letter-spacing:.12em}
+.war-section-label strong{font-size:1.1rem;color:#e3e5e7}
+.war-bar{height:9px;background:#24282c;border:1px solid rgba(190,198,205,.12);overflow:hidden}
+.war-bar i{display:block;height:100%;background:linear-gradient(90deg,#6e7a54,#a51e2b)}
+.war-bar-legend{margin-top:9px;color:#9299a0;font-size:.68rem}
+.war-performance-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.war-big{display:block;font:500 2.8rem Georgia,serif;color:#e3e5e7;margin:12px 0 2px}
+.war-panel p{color:#b9bec5;margin:8px 0 16px}
+.war-panel .war-bar{margin-top:16px}
+.war-note{font-size:.8rem;color:#9299a0;margin-top:22px;max-width:850px}
+.war-node-seal{width:min(360px,100%);margin:0 auto;border:1px solid rgba(165,30,43,.45);padding:35px;text-align:center;background:radial-gradient(ellipse,rgba(165,30,43,.13),transparent 72%)}
+.war-node-seal strong{display:block;font:500 4.5rem Georgia,serif;color:#e0e3e5}
+.war-node-seal span,.war-node-seal small{display:block;letter-spacing:.2em;color:#c4c9ce;font-size:.7rem}
+.war-node-seal small{margin-top:18px;color:#a35c63;font-size:.58rem}
+.war-strategy-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px}
+.war-index{color:#c16a72;font-size:.67rem;letter-spacing:.18em}
+.war-panel h3{margin:13px 0 8px;font-size:1.25rem}
+.war-recruit{display:flex;justify-content:space-between;align-items:center;gap:40px;padding:35px;border:1px solid rgba(165,30,43,.38);background:linear-gradient(110deg,rgba(165,30,43,.09),rgba(10,12,14,.8))}
+.war-recruit>div{max-width:760px}
+.war-recruit h2{margin:12px 0}
+.war-recruit p{color:#b9bec5}
+.war-hof{display:flex;align-items:center;gap:22px;padding:22px;border:1px solid var(--line);background:rgba(120,130,140,.045)}
+.war-hof>span{font:500 2rem Georgia,serif;color:#b85b64}
+.war-hof strong{letter-spacing:.1em}
+.war-hof p{margin:5px 0 0;color:#aeb3ba;font-size:.85rem}
+.war-hof>b{margin-left:auto;color:#9da987;font-size:.62rem;letter-spacing:.15em;white-space:nowrap}
+.war-standard{text-align:center;background:radial-gradient(ellipse at 50% 50%,rgba(165,30,43,.11),transparent 65%)}
+.war-standard h2{font-size:clamp(2.3rem,5vw,4.2rem);margin:18px 0}
+.war-standard p{color:#b9bec5;letter-spacing:.04em}
+@media(max-width:760px){.war-report-head{grid-template-columns:1fr}.war-result{width:150px}.war-stats{grid-template-columns:repeat(2,1fr)}.war-performance-grid,.war-strategy-grid{grid-template-columns:1fr}.war-recruit{display:block;padding:24px}.war-recruit .button{margin-top:16px}.war-hof{align-items:flex-start;flex-wrap:wrap}.war-hof>b{margin-left:0;width:100%}}
