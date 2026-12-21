@@ -41,3 +41,9 @@ Static bilingual website (German / English), prepared for GitHub Pages.
 - The language preference is stored locally in the visitor's browser; if storage is blocked, the redirect falls back to the browser language.
 - Gallery navigation is organized into Wallpaper and Poster categories. Category pages are ready for approved image uploads.
 - Only the approved initial Clan logo and Master Clown artwork are included.
+
+## Clan Wars section
+- `de/clan-wars.html` and `en/clan-wars.html` provide the bilingual Clan War Division, starting with War Report #001.
+- The report publishes only supported figures: 66,895 Clan Points, 13 of 24 listed players participating, 8 of 8 nodes captured, first place, and the verified core/support point split.
+- Individual member names and personal rankings are intentionally excluded from the public report. Unverified node-level trophy figures and unsupported comparisons are not published.
+- The Clan Wars link is included in the main navigation across the German and English pages.
