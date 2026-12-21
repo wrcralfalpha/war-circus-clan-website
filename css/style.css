@@ -685,3 +685,182 @@ nav a[href="recruitment.html"]:before{content:"";position:absolute;left:0;bottom
 .war-standard h2{font-size:clamp(2.3rem,5vw,4.2rem);margin:18px 0}
 .war-standard p{color:#b9bec5;letter-spacing:.04em}
 @media(max-width:760px){.war-report-head{grid-template-columns:1fr}.war-result{width:150px}.war-stats{grid-template-columns:repeat(2,1fr)}.war-performance-grid,.war-strategy-grid{grid-template-columns:1fr}.war-recruit{display:block;padding:24px}.war-recruit .button{margin-top:16px}.war-hof{align-items:flex-start;flex-wrap:wrap}.war-hof>b{margin-left:0;width:100%}}
+
+
+/* =========================================================
+   WAR CIRCUS / WAR ROOM VISUAL SYSTEM
+   Cinematic tactical interface, responsive and accessible
+   ========================================================= */
+:root{
+  --bg:#07080a;
+  --panel:#101216;
+  --olive:#78834d;
+  --steel-accent:#c2c8ce;
+  --red:#b51f2b;
+  --red2:#ed3343;
+  --steel:#d5d9de;
+  --text:#eceef0;
+  --muted:#aeb5bd;
+  --line:rgba(190,198,205,.2);
+  --max:1220px;
+}
+body{
+  background-color:#07080a;
+  background-image:
+    radial-gradient(ellipse at 50% 0%,rgba(105,112,120,.12),transparent 42%),
+    radial-gradient(ellipse at 8% 55%,rgba(181,31,43,.075),transparent 34%),
+    linear-gradient(180deg,#0b0d10 0%,#07080a 58%,#050607 100%);
+}
+body:before{
+  background:
+    linear-gradient(180deg,rgba(4,5,7,.1),rgba(4,5,7,.74)),
+    repeating-linear-gradient(135deg,rgba(255,255,255,.012) 0 1px,transparent 1px 5px),
+    radial-gradient(ellipse at 50% 12%,rgba(110,119,128,.15),transparent 48%),
+    linear-gradient(180deg,#0b0d10 0%,#07080a 58%,#050607 100%);
+}
+body:after{opacity:.28}
+header{
+  background:rgba(5,7,9,.94);
+  border-bottom:1px solid rgba(181,31,43,.42);
+  box-shadow:0 10px 35px rgba(0,0,0,.32);
+}
+.brand{letter-spacing:.16em}
+.brand img{filter:drop-shadow(0 0 12px rgba(181,31,43,.18))}
+nav{gap:clamp(10px,2vw,26px)}
+nav a, .nav-parent{color:#c3c8ce}
+nav a.active,nav a:hover,.nav-parent.active,.nav-parent:hover{color:#fff;text-shadow:0 0 14px rgba(237,51,67,.28)}
+.lang{border-color:rgba(190,198,205,.28);background:rgba(255,255,255,.025)}
+.hero{
+  min-height:82vh;
+  background:
+    radial-gradient(ellipse at 50% 35%,rgba(130,138,145,.16),transparent 55%),
+    radial-gradient(ellipse at 12% 72%,rgba(181,31,43,.12),transparent 34%),
+    linear-gradient(180deg,rgba(4,5,7,.12),#080a0d 92%);
+}
+.hero:after,.page-hero:after{
+  content:"";position:absolute;left:0;right:0;bottom:0;height:2px;
+  background:linear-gradient(90deg,transparent,var(--red),rgba(213,217,222,.55),var(--red),transparent);
+  opacity:.75;
+}
+.hero-logo{filter:drop-shadow(0 18px 34px rgba(0,0,0,.9)) drop-shadow(0 0 22px rgba(181,31,43,.13))}
+.eyebrow,.kicker,.breadcrumb,.category-index,.category-link,.timeline-phase,.crew-index,.recruit-number{
+  color:#d0d5da;
+}
+h1,h2,h3{
+  color:#e0e4e8;
+  text-shadow:0 2px 14px rgba(0,0,0,.7);
+}
+h1{letter-spacing:.035em;text-transform:uppercase}
+h2{letter-spacing:.018em}
+h3{color:#d8dde2}
+.lead,.section-head p,.copy p,.overview-card p,.timeline-content p,.timeline-next p{color:#b9c0c8}
+.button{
+  border:1px solid rgba(190,198,205,.35);
+  background:linear-gradient(180deg,rgba(255,255,255,.055),rgba(255,255,255,.012));
+  box-shadow:inset 0 1px rgba(255,255,255,.05),0 8px 22px rgba(0,0,0,.22);
+  position:relative;overflow:hidden;
+}
+.button.primary{
+  background:linear-gradient(135deg,#a71926,#d22b3c);
+  border-color:#d22b3c;
+  box-shadow:0 0 22px rgba(181,31,43,.18),inset 0 1px rgba(255,255,255,.16);
+}
+.button:hover{background:#e2e5e8;border-color:#e2e5e8;color:#090a0c;transform:translateY(-2px)}
+.section{position:relative;border-top:1px solid rgba(190,198,205,.14)}
+.section:nth-of-type(even){background:linear-gradient(180deg,rgba(255,255,255,.018),transparent 72%)}
+.section-head{position:relative;padding-left:22px}
+.section-head:before{
+  content:"";position:absolute;left:0;top:3px;bottom:4px;width:4px;
+  background:linear-gradient(180deg,var(--red2),rgba(181,31,43,.12));
+  box-shadow:0 0 14px rgba(181,31,43,.25);
+}
+.page-hero{
+  position:relative;overflow:hidden;
+  background:
+    radial-gradient(ellipse at 82% 15%,rgba(181,31,43,.12),transparent 32%),
+    linear-gradient(135deg,rgba(255,255,255,.025),transparent 48%);
+}
+.page-hero .container{position:relative;z-index:1}
+.page-hero .eyebrow:before,.section-head .eyebrow:before{
+  content:"///";color:var(--red2);font-weight:900;letter-spacing:.12em;margin-right:12px;
+}
+.overview-grid{gap:18px}
+.overview-card,.code-item,.crew-card,.recruit-step,.art-card,.member-tracker,.timeline-status,.timeline-next{
+  border:1px solid rgba(190,198,205,.2);
+  background:
+    linear-gradient(145deg,rgba(29,33,39,.94),rgba(9,11,14,.97)),
+    repeating-linear-gradient(135deg,rgba(255,255,255,.018) 0 1px,transparent 1px 6px);
+  box-shadow:0 18px 48px rgba(0,0,0,.34),inset 0 1px rgba(255,255,255,.035);
+}
+.overview-card{
+  min-height:310px;position:relative;overflow:hidden;
+  border-top:2px solid rgba(181,31,43,.72);
+}
+.overview-card:before,.code-item:before,.crew-card:before,.recruit-step:before{
+  content:"";position:absolute;top:0;left:0;width:58px;height:4px;
+  background:var(--red2);box-shadow:0 0 16px rgba(237,51,67,.25);
+}
+.overview-card:after{
+  content:"";position:absolute;right:-34px;top:-40px;width:170px;height:170px;
+  border:1px solid rgba(190,198,205,.1);transform:rotate(45deg);
+  box-shadow:0 0 0 18px rgba(255,255,255,.012),0 0 0 38px rgba(255,255,255,.008);
+  pointer-events:none;
+}
+.overview-card:hover{border-color:rgba(237,51,67,.6);transform:translateY(-5px);box-shadow:0 24px 55px rgba(0,0,0,.45),0 0 24px rgba(181,31,43,.08)}
+.category-index,.category-link{color:#d3d8dd}
+.category-link{border-top:1px solid rgba(190,198,205,.16);padding-top:14px}
+.code-grid{gap:16px}
+.code-item{position:relative;overflow:hidden;padding:28px}
+.code-item:hover,.recruit-step:hover,.crew-card:hover{border-color:rgba(237,51,67,.48);transform:translateY(-3px);transition:transform .22s,border-color .22s}
+.code-item .num{color:#d0d5da}
+.code-item-heading{display:flex;align-items:center;gap:14px;margin-bottom:16px}
+.code-emblem{width:54px;height:54px;object-fit:contain;filter:drop-shadow(0 0 10px rgba(181,31,43,.14))}
+.crew-card{position:relative}
+.crew-card:after{border-color:rgba(237,51,67,.12)}
+.crew-tag{border-color:rgba(237,51,67,.42);background:rgba(181,31,43,.08)}
+.member-tracker{border-color:rgba(237,51,67,.36)}
+.member-tracker-top strong span{color:var(--red2)}
+.member-tracker-bar i.filled{background:linear-gradient(90deg,#941723,#ed3343);border-color:#ed3343;box-shadow:0 0 12px rgba(237,51,67,.2)}
+.timeline:before{background:linear-gradient(180deg,rgba(190,198,205,.3),rgba(237,51,67,.85))}
+.timeline-number{border-color:rgba(190,198,205,.3);background:#12151a;color:#e0e4e8}
+.timeline-item-complete .timeline-number{background:linear-gradient(135deg,#8f1722,#c72b3a);border-color:#ed3343;box-shadow:0 0 20px rgba(181,31,43,.25)}
+.timeline-item-complete .timeline-content{border-bottom-color:rgba(237,51,67,.38)}
+.timeline-complete,.timeline-upcoming{border-color:rgba(237,51,67,.42);color:#f0c4c8;background:rgba(181,31,43,.07)}
+.timeline-status{border-color:rgba(237,51,67,.36)}
+.timeline-status strong{color:#f0f2f4}
+.timeline-next{border-style:solid;border-left:3px solid var(--red)}
+.dropdown-menu{background:#0b0d11;border-color:rgba(190,198,205,.22)}
+.dropdown-menu a:hover,.dropdown-menu a.active{background:rgba(181,31,43,.14)}
+footer{background:rgba(4,5,7,.55);border-top:1px solid rgba(181,31,43,.32);color:#a7afb7}
+.footer-links a:hover{color:var(--red2)}
+/* Tactical section markers and graphic separators */
+.section>.container>.eyebrow:first-child{display:inline-flex;align-items:center;gap:10px}
+.section>.container>.eyebrow:first-child:before{content:"";display:inline-block;width:28px;height:4px;background:var(--red2);box-shadow:0 0 12px rgba(237,51,67,.28)}
+/* Clan war report modules */
+.war-kpi,.war-stat,.war-panel,.war-card,.war-hof,.war-standard,.war-analysis,.war-strategy,.war-node,.war-report-card{
+  border-color:rgba(190,198,205,.2);
+  background:linear-gradient(145deg,rgba(28,32,38,.96),rgba(8,10,13,.98));
+  box-shadow:0 18px 42px rgba(0,0,0,.32),inset 0 1px rgba(255,255,255,.035);
+}
+.war-kpi,.war-stat,.war-panel,.war-card,.war-report-card{position:relative;overflow:hidden}
+.war-kpi:before,.war-stat:before,.war-panel:before,.war-card:before,.war-report-card:before{
+  content:"";position:absolute;left:0;top:0;width:44px;height:3px;background:var(--red2);
+}
+.war-number,.war-value,.stat-value{color:#f0f2f4}
+.war-accent,.war-highlight,.war-status{color:#ff5967}
+.war-bar,.progress-bar{background:rgba(255,255,255,.08)}
+.war-bar>span,.progress-bar>span{background:linear-gradient(90deg,#971824,#ed3343)}
+/* Keep all motion subtle and respect reduced-motion preferences */
+@media(max-width:760px){
+  .hero{min-height:70vh;padding:66px 0 58px}
+  .hero-logo{max-height:300px}
+  .overview-card{min-height:250px;padding:26px}
+  .code-item{padding:24px}
+  .section-head{padding-left:16px}
+  .page-hero{padding:70px 0 38px}
+  nav{gap:12px}
+}
+@media(prefers-reduced-motion:reduce){
+  .overview-card,.code-item,.crew-card,.recruit-step,.button{transition:none!important}
+  .overview-card:hover,.code-item:hover,.crew-card:hover,.recruit-step:hover,.button:hover{transform:none}
+}
