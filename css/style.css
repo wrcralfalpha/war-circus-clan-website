@@ -949,3 +949,7 @@ footer{background:rgba(4,5,7,.55);border-top:1px solid rgba(181,31,43,.32);color
  .war-bar-legend{font-size:.65rem}
 }
 @media(prefers-reduced-motion:reduce){.radar-graphic:before{animation:none}}
+
+.war-field-note{position:relative;margin-top:18px;padding:24px 26px 22px 28px;border:1px solid rgba(237,51,67,.34);border-left:3px solid #ed3343;background:linear-gradient(110deg,rgba(181,31,43,.09),rgba(10,12,15,.96))}
+.war-field-note strong{display:block;margin:10px 0;color:#e8ecef;font-size:1.04rem;letter-spacing:.08em}
+.war-field-note p{max-width:900px;margin:0;color:#b9c0c8}
