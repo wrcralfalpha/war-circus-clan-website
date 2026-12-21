@@ -953,3 +953,40 @@ footer{background:rgba(4,5,7,.55);border-top:1px solid rgba(181,31,43,.32);color
 .war-field-note{position:relative;margin-top:18px;padding:24px 26px 22px 28px;border:1px solid rgba(237,51,67,.34);border-left:3px solid #ed3343;background:linear-gradient(110deg,rgba(181,31,43,.09),rgba(10,12,15,.96))}
 .war-field-note strong{display:block;margin:10px 0;color:#e8ecef;font-size:1.04rem;letter-spacing:.08em}
 .war-field-note p{max-width:900px;margin:0;color:#b9c0c8}
+
+/* Subpage mission modules */
+.subpage-dossier{display:flex;align-items:center;justify-content:space-between;gap:18px;margin:0 0 28px;padding:13px 17px;border:1px solid rgba(190,198,205,.18);background:linear-gradient(90deg,rgba(181,31,43,.09),rgba(255,255,255,.018));color:#aeb6bf;font-size:.65rem;letter-spacing:.16em;text-transform:uppercase}
+.subpage-dossier strong{color:#e9edf0;font-weight:600}
+.subpage-dossier .dossier-state{color:#ef6974}
+.code-item-emblem{min-height:290px}
+.code-item-emblem .code-item-heading{align-items:center}
+.code-item-emblem .code-emblem{width:58px;height:58px;padding:8px;border:1px solid rgba(190,198,205,.16);background:rgba(255,255,255,.018)}
+.timeline-status{display:grid;grid-template-columns:1fr auto;align-items:center;gap:0 24px;padding:26px 30px}
+.timeline-status .kicker{grid-column:1/-1}
+.timeline-status strong{grid-row:2/4;font-family:Georgia,serif;font-size:4rem;color:#f0f2f4}
+.timeline-status p{max-width:760px;margin:0;color:#b9c0c8}
+.timeline-item{position:relative}
+.timeline-content{position:relative}
+.timeline-item-complete .timeline-content:after{content:"";position:absolute;right:0;top:0;width:58px;height:58px;border:1px solid rgba(237,51,67,.3);border-radius:50%;background:radial-gradient(circle,rgba(181,31,43,.17),transparent 70%)}
+.timeline-next{position:relative;overflow:hidden;padding:28px 30px}
+.timeline-next:after{content:"";position:absolute;right:-30px;bottom:-75px;width:180px;height:180px;border:1px solid rgba(190,198,205,.09);transform:rotate(45deg);pointer-events:none}
+.recruitment-steps{counter-reset:recruit}
+.recruit-step{display:flex;align-items:flex-start;gap:22px;min-height:160px;padding:28px;position:relative;overflow:hidden}
+.recruit-step .recruit-number{display:grid;place-items:center;flex:0 0 54px;height:54px;border:1px solid rgba(237,51,67,.5);background:rgba(181,31,43,.1);color:#f06a75;font-family:Georgia,serif;font-size:1.45rem}
+.recruit-step h3{margin-top:4px}
+.recruitment-footer{margin-top:24px;padding:28px;border:1px solid rgba(237,51,67,.34);background:linear-gradient(110deg,rgba(181,31,43,.1),rgba(10,12,15,.96))}
+.recruitment-footer>p{color:#c3cbd2}
+.contact-layout{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:stretch}
+.contact-terminal{display:flex;flex-direction:column;justify-content:center;min-height:240px;padding:30px;border:1px solid rgba(237,51,67,.35);background:radial-gradient(ellipse at 90% 15%,rgba(181,31,43,.13),transparent 45%),linear-gradient(145deg,#1b1f25,#090b0e)}
+.contact-terminal .ops-label{margin-bottom:18px}
+.contact-terminal a{font-size:clamp(1rem,2vw,1.35rem);color:#f0f2f4;text-decoration:none}
+.contact-terminal a:hover{color:#ff6874}
+.crew-card-leader{border-top:2px solid rgba(237,51,67,.7)}
+@media(max-width:760px){
+ .subpage-dossier{align-items:flex-start;flex-direction:column;gap:7px}
+ .timeline-status{grid-template-columns:1fr}
+ .timeline-status strong{grid-row:auto;font-size:3rem}
+ .timeline-status p{margin-top:6px}
+ .recruit-step{gap:15px;padding:22px}
+ .contact-layout{grid-template-columns:1fr}
+}
