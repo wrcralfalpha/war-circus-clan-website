@@ -864,3 +864,88 @@ footer{background:rgba(4,5,7,.55);border-top:1px solid rgba(181,31,43,.32);color
   .overview-card,.code-item,.crew-card,.recruit-step,.button{transition:none!important}
   .overview-card:hover,.code-item:hover,.crew-card:hover,.recruit-step:hover,.button:hover{transform:none}
 }
+
+
+/* =========================================================
+   WAR ROOM / visual modules for landing page and war reports
+   ========================================================= */
+.landing-ops{padding:42px 0 82px;background:linear-gradient(180deg,rgba(8,10,13,.4),rgba(8,10,13,.92));border-top:1px solid rgba(190,198,205,.14)}
+.ops-shell{display:grid;grid-template-columns:1.05fr .95fr;gap:22px;align-items:stretch}
+.ops-panel{position:relative;overflow:hidden;padding:28px;border:1px solid rgba(190,198,205,.22);background:linear-gradient(145deg,rgba(27,31,37,.97),rgba(8,10,13,.98));box-shadow:0 20px 55px rgba(0,0,0,.4)}
+.ops-panel:before{content:"";position:absolute;left:0;top:0;width:68px;height:3px;background:#ed3343;box-shadow:0 0 16px rgba(237,51,67,.4)}
+.ops-panel-head{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-bottom:24px}
+.ops-label{font-size:.67rem;letter-spacing:.2em;color:#c5cbd1;text-transform:uppercase}
+.ops-status{display:inline-flex;align-items:center;gap:8px;padding:6px 9px;border:1px solid rgba(164,178,112,.38);background:rgba(120,131,77,.1);color:#d8e0c3;font-size:.62rem;letter-spacing:.16em}
+.ops-status:before{content:"";width:7px;height:7px;border-radius:50%;background:#a4b270;box-shadow:0 0 10px #a4b270}
+.ops-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.ops-metric{padding:16px;border:1px solid rgba(190,198,205,.14);background:rgba(255,255,255,.025)}
+.ops-metric span{display:block;color:#aeb6bf;font-size:.62rem;letter-spacing:.16em;text-transform:uppercase}
+.ops-metric strong{display:block;margin-top:7px;color:#eef1f4;font-family:Georgia,"Times New Roman",serif;font-size:2rem;font-weight:500;line-height:1.1}
+.ops-metric small{display:block;margin-top:5px;color:#9da6af;font-size:.72rem}
+.ops-radar{min-height:100%;display:grid;grid-template-columns:minmax(150px,.8fr) 1fr;align-items:center;gap:20px}
+.radar-graphic{position:relative;width:min(100%,230px);aspect-ratio:1;margin:auto;border:1px solid rgba(190,198,205,.28);border-radius:50%;background:radial-gradient(circle,rgba(181,31,43,.12) 0 2%,transparent 3% 29%,rgba(190,198,205,.12) 30% 30.5%,transparent 31% 49%,rgba(190,198,205,.12) 50% 50.5%,transparent 51% 69%,rgba(190,198,205,.12) 70% 70.5%,transparent 71%),linear-gradient(90deg,transparent 49.7%,rgba(190,198,205,.2) 50%,transparent 50.3%),linear-gradient(0deg,transparent 49.7%,rgba(190,198,205,.2) 50%,transparent 50.3%)}
+.radar-graphic:before{content:"";position:absolute;inset:0;border-radius:50%;background:conic-gradient(from 0deg,transparent 0 76%,rgba(237,51,67,.26) 88%,transparent 100%);animation:opsRadar 8s linear infinite}
+.radar-graphic:after{content:"";position:absolute;width:8px;height:8px;left:63%;top:29%;border-radius:50%;background:#ed3343;box-shadow:0 0 13px #ed3343,0 0 28px rgba(237,51,67,.5)}
+.radar-core{position:absolute;inset:44%;border-radius:50%;background:#ed3343;box-shadow:0 0 18px rgba(237,51,67,.6)}
+.ops-radar-copy h3{margin:0 0 12px;font-size:1.45rem}
+.ops-radar-copy p{color:#b6bec6;font-size:.9rem}
+.ops-target{display:flex;align-items:center;gap:12px;margin-top:18px;padding-top:16px;border-top:1px solid rgba(190,198,205,.16)}
+.ops-target b{color:#f05a67;font-size:1.35rem}
+.ops-target span{color:#aeb6bf;font-size:.68rem;letter-spacing:.12em}
+.ops-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.war-hero{overflow:hidden;background:radial-gradient(ellipse at 86% 22%,rgba(181,31,43,.17),transparent 30%),linear-gradient(135deg,rgba(255,255,255,.025),transparent 50%)}
+.war-hero:before{content:"";position:absolute;right:5%;top:8%;width:240px;height:240px;border:1px solid rgba(190,198,205,.12);border-radius:50%;box-shadow:0 0 0 22px rgba(190,198,205,.018),0 0 0 48px rgba(190,198,205,.012)}
+.war-stamp{display:inline-block;margin-top:28px;padding:8px 13px;border:1px solid rgba(237,51,67,.55);color:#f07881;font-size:.65rem;letter-spacing:.2em;transform:rotate(-2deg)}
+.war-report{background:linear-gradient(180deg,rgba(181,31,43,.045),transparent 80%)}
+.war-report-head{display:grid;grid-template-columns:1fr 190px;gap:24px;align-items:center;margin-bottom:30px}
+.war-lead{max-width:740px;color:#b9c0c8}
+.war-result{display:flex;flex-direction:column;align-items:center;justify-content:center;min-height:170px;border:1px solid rgba(237,51,67,.46);background:radial-gradient(circle,rgba(181,31,43,.17),rgba(10,12,15,.9) 70%);box-shadow:inset 0 0 30px rgba(181,31,43,.08)}
+.war-result span,.war-result b{font-size:.62rem;letter-spacing:.2em;color:#bfc6cd}
+.war-result strong{font-family:Georgia,"Times New Roman",serif;font-size:4.2rem;line-height:1;color:#f0f2f4}
+.war-result sup{font-family:Arial,sans-serif;font-size:.8rem;color:#ed5965}
+.war-stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.war-stats article{position:relative;padding:20px;border:1px solid rgba(190,198,205,.18);background:linear-gradient(145deg,rgba(29,33,39,.94),rgba(8,10,13,.98))}
+.war-stats article:before{content:"";position:absolute;top:0;left:0;width:34px;height:3px;background:#ed3343}
+.war-stats span{display:block;color:#aeb6bf;font-size:.62rem;letter-spacing:.15em}
+.war-stats strong{display:block;margin-top:9px;color:#f0f2f4;font-family:Georgia,"Times New Roman",serif;font-size:clamp(1.7rem,3vw,2.4rem);font-weight:500}
+.war-participation{margin-top:20px;padding:24px;border:1px solid rgba(190,198,205,.16);background:rgba(255,255,255,.018)}
+.war-section-label{display:flex;justify-content:space-between;gap:12px;margin-bottom:12px;color:#c6cdd3;font-size:.68rem;letter-spacing:.15em}
+.war-section-label strong{color:#f06a75;font-size:1.2rem}
+.war-bar{height:11px;overflow:hidden;background:rgba(255,255,255,.08);border:1px solid rgba(190,198,205,.1)}
+.war-bar i{display:block;height:100%;background:linear-gradient(90deg,#941723,#ed3343);box-shadow:0 0 14px rgba(237,51,67,.25)}
+.war-bar-legend{display:flex;justify-content:space-between;gap:12px;margin-top:10px;color:#aeb6bf;font-size:.72rem}
+.war-performance-grid,.war-strategy-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+.war-panel{padding:26px;border:1px solid rgba(190,198,205,.18);background:linear-gradient(145deg,rgba(28,32,38,.96),rgba(8,10,13,.98))}
+.war-big{display:block;margin:14px 0 8px;color:#f0f2f4;font-family:Georgia,"Times New Roman",serif;font-size:clamp(2.4rem,5vw,3.8rem);font-weight:500}
+.war-panel p{color:#b9c0c8}
+.war-note{margin-top:22px;color:#aeb6bf;font-size:.82rem}
+.war-node-seal{width:min(100%,360px);aspect-ratio:1;margin:0 auto;display:flex;flex-direction:column;align-items:center;justify-content:center;border:1px solid rgba(237,51,67,.48);border-radius:50%;background:radial-gradient(circle,rgba(181,31,43,.15),rgba(9,11,14,.9) 66%);box-shadow:0 0 0 12px rgba(190,198,205,.025),0 0 0 24px rgba(190,198,205,.018),0 20px 60px rgba(0,0,0,.35);text-align:center}
+.war-node-seal strong{color:#f1f3f5;font-family:Georgia,"Times New Roman",serif;font-size:4.2rem;font-weight:500}
+.war-node-seal span{color:#ed5965;font-size:.76rem;letter-spacing:.22em}
+.war-node-seal small{margin-top:14px;color:#aeb6bf;font-size:.58rem;letter-spacing:.12em}
+.war-index{display:block;margin-bottom:16px;color:#f06a75;font-size:.66rem;letter-spacing:.18em}
+.war-recruit{display:flex;align-items:center;justify-content:space-between;gap:28px;padding:34px;border:1px solid rgba(237,51,67,.34);background:linear-gradient(110deg,rgba(181,31,43,.1),rgba(12,14,18,.96) 58%)}
+.war-recruit>div{max-width:760px}
+.war-recruit p{color:#b9c0c8}
+.war-hof{display:flex;align-items:center;gap:22px;padding:22px;border:1px solid rgba(190,198,205,.18);background:linear-gradient(110deg,rgba(181,31,43,.1),rgba(10,12,15,.95))}
+.war-hof>span{display:grid;place-items:center;flex:0 0 54px;height:54px;border:1px solid rgba(237,51,67,.5);color:#f06a75;font-family:Georgia,serif;font-size:1.5rem}
+.war-hof>div{flex:1}
+.war-hof strong{color:#e6eaee;letter-spacing:.1em}
+.war-hof p{margin:6px 0 0;color:#aeb6bf;font-size:.84rem}
+.war-hof>b{color:#e36a74;font-size:.62rem;letter-spacing:.14em}
+.war-standard{background:radial-gradient(ellipse at 50% 50%,rgba(181,31,43,.12),transparent 65%)}
+@keyframes opsRadar{to{transform:rotate(360deg)}}
+@media(max-width:760px){
+ .ops-shell,.ops-radar{grid-template-columns:1fr}
+ .ops-radar{gap:16px}
+ .radar-graphic{width:190px}
+ .war-report-head{grid-template-columns:1fr}
+ .war-result{min-height:130px}
+ .war-stats{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .war-performance-grid,.war-strategy-grid{grid-template-columns:1fr}
+ .war-recruit{align-items:flex-start;flex-direction:column;padding:25px}
+ .war-hof{align-items:flex-start;flex-wrap:wrap}
+ .war-hof>b{width:100%;padding-left:76px}
+ .war-bar-legend{font-size:.65rem}
+}
+@media(prefers-reduced-motion:reduce){.radar-graphic:before{animation:none}}
