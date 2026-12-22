@@ -1,13 +1,67 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080a08"><meta name="description" content="WAR CIRCUS Clan War Division. Reports, results and strategy from our Clan Wars.">
-<title>CLAN WARS | WAR CIRCUS</title><link rel="stylesheet" href="../css/style.css?v=20261221-warroom4"></head><body>
+<title>CLAN WARS | WAR CIRCUS</title><link rel="stylesheet" href="../css/style.css?v=20261221-warroom4">
+<style>
+.current-war{position:relative;overflow:hidden;background:linear-gradient(135deg,rgba(18,23,20,.98),rgba(8,10,8,.98));border-top:1px solid rgba(190,55,43,.5);border-bottom:1px solid rgba(190,55,43,.25)}
+.current-war:before{content:"";position:absolute;inset:0;background:radial-gradient(ellipse at 90% 10%,rgba(177,43,35,.14),transparent 42%);pointer-events:none}
+.current-war .container{position:relative}
+.current-war-head{display:flex;justify-content:space-between;align-items:flex-start;gap:24px;margin-bottom:28px}
+.current-war-head h2{margin:.35rem 0 .55rem}
+.current-war-status{display:inline-flex;align-items:center;gap:9px;color:#f0b5aa;font-size:.72rem;letter-spacing:.16em;font-weight:800}
+.current-war-status:before{content:"";width:8px;height:8px;border-radius:50%;background:#df493c;box-shadow:0 0 12px #df493c}
+.current-war-clock{border:1px solid rgba(211,67,55,.45);background:rgba(125,29,25,.16);padding:14px 18px;min-width:170px;text-align:right}
+.current-war-clock span,.current-war-clock strong{display:block}
+.current-war-clock span{font-size:.65rem;letter-spacing:.14em;color:#c98c83}
+.current-war-clock strong{font-size:1.05rem;color:#fff;margin-top:5px}
+.current-war-stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:0 0 20px}
+.current-war-stats article,.current-war-card{border:1px solid rgba(255,255,255,.09);background:rgba(255,255,255,.025);padding:18px}
+.current-war-stats span{display:block;color:#9da49e;font-size:.68rem;letter-spacing:.12em}
+.current-war-stats strong{display:block;font-size:clamp(1.45rem,3vw,2.1rem);margin-top:7px;color:#f4f1e9}
+.current-war-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(260px,.85fr);gap:16px}
+.current-war-card h3{font-size:1rem;letter-spacing:.08em;margin:0 0 18px}
+.current-war-meter-head,.current-war-player-head{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.current-war-meter-head strong{font-size:1.4rem}
+.current-war-track,.current-war-player-track{height:9px;background:rgba(255,255,255,.09);overflow:hidden;margin:10px 0 8px}
+.current-war-track span,.current-war-player-track span{display:block;height:100%;background:linear-gradient(90deg,#8c2924,#e65a49);box-shadow:0 0 12px rgba(220,65,52,.28)}
+.current-war-subline{display:flex;justify-content:space-between;color:#aab0aa;font-size:.75rem}
+.current-war-player{padding:10px 0;border-bottom:1px solid rgba(255,255,255,.07)}
+.current-war-player:last-child{border-bottom:0}
+.current-war-player-head{font-size:.82rem}
+.current-war-player-head b{color:#f0eee7;font-variant-numeric:tabular-nums}
+.current-war-player-head small{color:#b4a39c;margin-left:6px;font-size:.65rem}
+.current-war-player-track{height:5px;margin:7px 0 0}
+.current-war-player-track span{background:linear-gradient(90deg,#8b3029,#c64a3f)}
+.current-war-notes{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin-top:16px}
+.current-war-note{padding:16px 18px;border-left:3px solid #a93c33;background:rgba(255,255,255,.025)}
+.current-war-note.positive{border-color:#6e9b71}
+.current-war-note strong{display:block;font-size:.76rem;letter-spacing:.09em;margin-bottom:6px}
+.current-war-note p{margin:0;color:#b8beb8;font-size:.84rem;line-height:1.55}
+.current-war-foot{margin-top:16px;color:#929b94;font-size:.74rem}
+@media(max-width:720px){.current-war-head{display:block}.current-war-clock{display:inline-block;text-align:left;margin-top:16px}.current-war-stats{grid-template-columns:1fr 1fr}.current-war-grid{grid-template-columns:1fr}.current-war-notes{grid-template-columns:1fr}}
+</style>
+</head><body>
 <header><div class="container nav">
 <a class="brand" href="index.html"><img src="../assets/Zirkus_Klein.png" alt="WAR CIRCUS"><span><strong>WAR CIRCUS</strong></span></a>
 <button class="mobile-toggle" aria-label="Open navigation">MENU</button>
 <nav><a href="index.html">HOME</a><a href="recruitment.html">RECRUITMENT</a><div class="nav-dropdown clan-dropdown"><a class="nav-parent" href="about.html">ABOUT THE CLAN</a><div class="dropdown-menu"><a href="clan-philosophie.html">CLAN PHILOSOPHY</a><a href="clan-kodex.html">CLAN CODE</a><a href="timeline.html">TIMELINE</a><a href="teamstructure.html">TEAM STRUCTURE</a></div></div><a href="clan-wars.html" class="active">CLAN WARS</a><a href="contact.html">CONTACT</a></nav>
 <div class="lang"><a href="../de/clan-wars.html">DE</a> / <a class="current" href="../en/clan-wars.html">EN</a></div></div></header>
 <main>
+
+<section class="section current-war" id="current-war"><div class="container">
+<div class="current-war-head"><div><div class="current-war-status">LIVE FIELD REPORT / WAR 002 IN PROGRESS</div><h2>SECOND WAR. CURRENT STATUS.</h2><p class="war-lead">The second Clan War is underway. This is a live snapshot, not the final result.</p></div><div class="current-war-clock"><span>TIME REMAINING</span><strong>5 DAYS · 5 HRS.</strong></div></div>
+<div class="current-war-stats"><article><span>TOTAL POINTS</span><strong>10,806</strong></article><article><span>ACTIVE PLAYERS</span><strong>7 / 22</strong></article><article><span>PARTICIPATION</span><strong>31.8%</strong></article></div>
+<div class="current-war-grid"><div class="current-war-card"><h3>PLAYER PARTICIPATION</h3><div class="current-war-meter-head"><span>Active participation</span><strong>31.8%</strong></div><div class="current-war-track" role="img" aria-label="31.8 percent participation, 7 of 22 players"><span style="width:31.8%"></span></div><div class="current-war-subline"><span>7 players with points</span><span>15 without points yet</span></div><h3 style="margin-top:25px">CURRENT TOP CONTRIBUTORS</h3>
+<div class="current-war-player"><div class="current-war-player-head"><span>01 · WrC.Ralfalpha</span><b>4,710 <small>43.6%</small></b></div><div class="current-war-player-track"><span style="width:43.6%"></span></div></div>
+<div class="current-war-player"><div class="current-war-player-head"><span>02 · curapepe</span><b>2,000 <small>18.5%</small></b></div><div class="current-war-player-track"><span style="width:18.5%"></span></div></div>
+<div class="current-war-player"><div class="current-war-player-head"><span>03 · |30L65s3z6X7 <small>NEW / UNDER REVIEW</small></span><b>1,360 <small>12.6%</small></b></div><div class="current-war-player-track"><span style="width:12.6%"></span></div></div>
+<div class="current-war-player"><div class="current-war-player-head"><span>04 · ShadabAk47</span><b>approx. 880 <small>8.1%</small></b></div><div class="current-war-player-track"><span style="width:8.1%"></span></div></div>
+<div class="current-war-player"><div class="current-war-player-head"><span>05 · 3AgreeDuo6AaJV</span><b>700 <small>6.5%</small></b></div><div class="current-war-player-track"><span style="width:6.5%"></span></div></div>
+<div class="current-war-player"><div class="current-war-player-head"><span>06 · nariman670</span><b>700 <small>6.5%</small></b></div><div class="current-war-player-track"><span style="width:6.5%"></span></div></div>
+<div class="current-war-player"><div class="current-war-player-head"><span>07 · 5GpenJora4aJQ</span><b>456 <small>4.2%</small></b></div><div class="current-war-player-track"><span style="width:4.2%"></span></div></div>
+</div><div class="current-war-card"><h3>FIELD INTELLIGENCE</h3><div class="current-war-note positive"><strong>POSITIVE DEVELOPMENT</strong><p>After scoring zero points in the first war, 3AgreeDuo6AaJV and nariman670 are now actively contributing.</p></div><div class="current-war-note" style="margin-top:12px"><strong>ATTENTION / 15 WITHOUT POINTS</strong><p>15 of 22 players have not scored yet, including three CORE players: Dan_1202li, d5bqgeshaCC and amir23w6.</p></div><div class="current-war-note" style="margin-top:12px"><strong>LEADERSHIP STATUS</strong><p>Deputy MeisterOG remains excused and is not classified as inactive.</p></div><div class="current-war-note" style="margin-top:12px"><strong>NEW MEMBER / EVALUATION</strong><p>|30L65s3z6X7 is currently under review. Team-structure placement will follow the evaluation.</p></div></div></div>
+<p class="current-war-foot">All figures are provisional. Rankings and participation may change before the war ends. The official final report will follow when the remaining war time has elapsed.</p>
+</div></section>
 <section class="page-hero war-hero"><div class="container"><div class="breadcrumb">WAR CIRCUS / OPERATIONS</div><div class="eyebrow">COMPETE · CONTRIBUTE · CONQUER</div><h1>CLAN WAR DIVISION</h1><p class="lead" style="margin:0">Our Clan Wars show what we can achieve together and how we grow stronger as a team.</p><div class="war-stamp">FIELD REPORTS / WAR ARCHIVE</div></div></section>
 <section class="section war-report" id="reports"><div class="container">
 <div class="war-report-head"><div><div class="kicker">WAR REPORT #001 / FIRST CAMPAIGN</div><h2>FIRST WAR. FIRST VICTORY.</h2><p class="war-lead">A successful opening: WAR CIRCUS finished 1st in its group in the first reviewed Clan War and captured all eight nodes.</p></div><div class="war-result"><span>GROUP RESULT</span><strong>1<sup>ST</sup></strong><b>PLACE</b></div></div>
