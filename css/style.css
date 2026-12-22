@@ -1124,3 +1124,25 @@ footer{background:rgba(4,5,7,.55);border-top:1px solid rgba(181,31,43,.32);color
 .war-rank-track{height:7px;margin:10px 0 0 46px;overflow:hidden;background:rgba(255,255,255,.075);border:1px solid rgba(190,198,205,.1)}
 .war-rank-track span{display:block;height:100%;min-width:2px;background:linear-gradient(90deg,#861622,#d52b3a 75%,#ff6874);box-shadow:0 0 12px rgba(237,51,67,.25)}
 @media(max-width:600px){.war-rank-row{padding:12px}.war-rank-top{grid-template-columns:27px minmax(0,1fr);gap:8px}.war-rank-top strong{grid-column:2;white-space:normal;font-size:.72rem}.war-rank-track{margin-left:35px}}
+
+/* Team affiliation markers in first-war ranking */
+.war-team-legend{display:flex;flex-wrap:wrap;gap:8px 18px;margin:0 0 18px;padding:12px 14px;border:1px solid rgba(190,198,205,.12);background:rgba(255,255,255,.018)}
+.war-team-legend span,.war-team-tag{display:inline-flex;align-items:center;gap:6px;font-size:.62rem;font-weight:700;letter-spacing:.1em}
+.war-team-legend span:before,.war-team-tag:before{content:"";width:7px;height:7px;border-radius:50%;background:currentColor;box-shadow:0 0 9px currentColor}
+.legend-leadership,.team-leadership .war-team-tag{color:#e4c47a}
+.legend-core,.team-core .war-team-tag{color:#8fb7d8}
+.legend-support,.team-support .war-team-tag{color:#9bc58b}
+.legend-reserve,.team-reserve .war-team-tag{color:#c19bd5}
+.war-rank-row.team-leadership{border-left:3px solid #e4c47a;background:linear-gradient(90deg,rgba(228,196,122,.09),rgba(255,255,255,.012) 62%)}
+.war-rank-row.team-core{border-left:3px solid #8fb7d8}
+.war-rank-row.team-support{border-left:3px solid #9bc58b}
+.war-rank-row.team-reserve{border-left:3px solid #c19bd5}
+.war-rank-row.team-leadership .war-rank-track span{background:linear-gradient(90deg,#a17a32,#e4c47a)}
+.war-rank-row.team-core .war-rank-track span{background:linear-gradient(90deg,#426d91,#8fb7d8)}
+.war-rank-row.team-support .war-rank-track span{background:linear-gradient(90deg,#557d48,#9bc58b)}
+.war-rank-row.team-reserve .war-rank-track span{background:linear-gradient(90deg,#79558d,#c19bd5)}
+.war-rank-top{grid-template-columns:34px minmax(0,1fr) auto auto}
+.war-rank-name{grid-column:2}
+.war-team-tag{grid-column:3;grid-row:1;white-space:nowrap;margin-left:10px}
+.war-rank-top strong{grid-column:4;grid-row:1}
+@media(max-width:600px){.war-rank-top{grid-template-columns:27px minmax(0,1fr) auto}.war-rank-name{grid-column:2;grid-row:1}.war-team-tag{grid-column:2;grid-row:2;margin:3px 0 0}.war-rank-top strong{grid-column:3;grid-row:1;align-self:start}.war-rank-track{margin-left:35px}}
