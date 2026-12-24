@@ -1,7 +1,44 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#080a08"><meta name="description" content="WAR CIRCUS. CoDM clan. Loyalty. Activity. Identity.">
-<title>HOME | WAR CIRCUS</title><link rel="stylesheet" href="../css/style.css?v=20261221-artwork1"></head><body>
+<title>HOME | WAR CIRCUS</title><link rel="stylesheet" href="../css/style.css?v=20261221-artwork1"><style>
+.live-dashboard{background:linear-gradient(145deg,#111713,#080a08);border-top:1px solid rgba(202,67,55,.35);border-bottom:1px solid rgba(202,67,55,.2)}
+.dashboard-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.dashboard-metric{padding:18px;border:1px solid rgba(255,255,255,.09);background:rgba(255,255,255,.025)}
+.dashboard-metric span{display:block;color:#a6afa7;font-size:.66rem;letter-spacing:.12em}
+.dashboard-metric strong{display:block;font-size:clamp(1.35rem,3vw,2rem);margin-top:7px;color:#f2eee7}
+.dashboard-metric small{color:#9aa39b;font-size:.7rem}
+.dashboard-bar{height:9px;background:rgba(255,255,255,.1);margin:12px 0 7px;overflow:hidden}
+.dashboard-bar i{display:block;height:100%;background:linear-gradient(90deg,#842b25,#df5949)}
+.dashboard-foot{color:#9ca59d;font-size:.75rem;line-height:1.55;margin-top:16px}
+.dashboard-news{margin-top:18px;padding:18px;border-left:3px solid #b44a3e;background:rgba(255,255,255,.025)}
+.dashboard-news strong{display:block;letter-spacing:.08em;font-size:.8rem;margin-bottom:6px}
+.dashboard-news p{margin:0;color:#c1c8c0}
+.member-ranking{background:#0b0e0c}
+.member-ranking-head{display:flex;justify-content:space-between;align-items:end;gap:20px;margin-bottom:20px}
+.member-ranking-head small{color:#9ba49c}
+.member-table{border:1px solid rgba(255,255,255,.1);background:rgba(255,255,255,.02)}
+.member-table-head,.member-row{display:grid;grid-template-columns:36px minmax(140px,1.3fr) 90px 70px 115px minmax(90px,.8fr);align-items:center;gap:10px;padding:11px 13px}
+.member-table-head{background:rgba(255,255,255,.05);font-size:.6rem;letter-spacing:.1em;color:#9da69e}
+.member-row{border-top:1px solid rgba(255,255,255,.06);border-left:3px solid transparent;font-size:.76rem}
+.member-row.team-leadership{border-left-color:#c49a45}.member-row.team-core{border-left-color:#5794c9}.member-row.team-support{border-left-color:#6b9b70}.member-row.team-reserve{border-left-color:#9b79c5}.member-row.team-inactive{border-left-color:#737a76}
+.member-row .rank{color:#8f9991;font-size:.68rem}
+.member-row .member{font-weight:700;overflow-wrap:anywhere}
+.member-row .member small{display:block;color:#929b94;font-size:.57rem;letter-spacing:.07em;margin-top:3px}
+.member-row strong{text-align:right;font-variant-numeric:tabular-nums}
+.member-row>span:nth-child(4),.member-row .week-share{text-align:right;font-variant-numeric:tabular-nums;color:#c2c9c1}
+.member-bar{height:6px;background:rgba(255,255,255,.1);overflow:hidden}
+.member-bar i{display:block;height:100%;background:linear-gradient(90deg,#852d26,#d95145)}
+.no-war-points .member-bar i{width:0!important}.no-war-points>span:nth-child(4){color:#7d877f}
+.team-legend{display:flex;gap:12px 18px;flex-wrap:wrap;margin:15px 0;color:#aab2aa;font-size:.65rem}
+.team-legend span:before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;margin-right:6px;background:currentColor}
+.team-legend .lead{color:#c49a45}.team-legend .core{color:#5794c9}.team-legend .support{color:#6b9b70}.team-legend .reserve{color:#9b79c5}.team-legend .inactive{color:#737a76}
+.history-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.history-card{border:1px solid rgba(255,255,255,.1);padding:20px;background:rgba(255,255,255,.025)}
+.history-card h3{margin:0 0 8px}.history-card strong{font-size:1.7rem}.history-card p{color:#adb5ad}
+@media(max-width:760px){.dashboard-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.member-ranking-head{display:block}.member-table-head,.member-row{grid-template-columns:24px minmax(100px,1fr) 65px 48px;gap:6px;padding:9px 7px}.member-table-head span:nth-child(5),.member-table-head span:nth-child(6),.member-row .week-share,.member-row .member-bar{display:none}.member-row{font-size:.7rem}.member-row .member small{font-size:.5rem}.history-grid{grid-template-columns:1fr}}
+</style>
+</head><body>
 
 <header><div class="container nav">
 <a class="brand" href="index.html"><img src="../assets/Zirkus_Klein.png?v=20261212-zirkus-klein" alt="WAR CIRCUS wordmark"><span><strong>WAR Circus</strong></span></a>
@@ -9,25 +46,22 @@
 <nav><a class="active" href="index.html">HOME</a><a class="" href="recruitment.html">RECRUITMENT</a><div class="nav-dropdown clan-dropdown"><a class="nav-parent" href="about.html">ABOUT THE CLAN</a><div class="dropdown-menu"><a class="" href="clan-philosophie.html">CLAN PHILOSOPHY</a><a class="" href="clan-kodex.html">CLAN CODE</a><a class="" href="timeline.html">TIMELINE</a><a href="teamstructure.html">TEAM STRUCTURE</a></div></div><a href="clan-wars.html">CLAN WARS</a><a class="" href="contact.html">CONTACT</a></nav>
 <div class="lang"><a class="" href="../de/index.html">DE</a> / <a class="current" href="../en/index.html">EN</a></div>
 </div></header>
-<main><section class="hero landing-hero"><div class="fog-layer" aria-hidden="true"></div><div class="radar-scan" aria-hidden="true"></div><div class="container">
-<img class="hero-logo" src="../assets/Lumii_20261208_170754068.png" alt="WAR CIRCUS logo with clown">
-<div class="eyebrow">CoDM · LOYALTY · ACTIVITY · IDENTITY</div><h1 class="glitch-title" data-text="WELCOME TO THE CIRCUS.">WELCOME TO THE CIRCUS.</h1>
-<p class="lead">WAR CIRCUS is a CoDM clan. It lives through the people who carry it.</p>
-<div class="actions"><a class="button primary" href="about.html">ABOUT WAR CIRCUS</a></div>
+<main>
+<section class="section live-dashboard"><div class="container">
+<div class="eyebrow">COMMAND STATUS / WAR 002 · PROVISIONAL</div><h2>WAR CIRCUS / LIVE STATUS.</h2><div class="dashboard-grid">
+<article class="dashboard-metric"><span>CLAN ROSTER</span><strong>18 / 45</strong><small>27 open slots</small></article>
+<article class="dashboard-metric"><span>CLAN WAR 002</span><strong>29,025</strong><small>Points · current snapshot</small></article>
+<article class="dashboard-metric"><span>ACTIVE PLAYERS</span><strong>9 / 18</strong><small>50.0% participation</small><div class="dashboard-bar"><i style="width:50%"></i></div></article>
+<article class="dashboard-metric"><span>TIME REMAINING</span><strong>3D · 14H</strong><small>Provisional snapshot</small></article>
+</div>
+<div class="dashboard-news"><strong>NEWS / ROSTER & PERFORMANCE UPDATE</strong><p>Roster reduced to 18 members, 5GpenJora4aJQ reaches rank 2, MeisterOG returns, dssdf3wdde makes a comeback, new member |30L65s3z6X7 reaches rank 4.</p></div>
+<p class="dashboard-foot">The second Clan War is still in progress. All figures are provisional. The final result will be added after the war ends. No node or point targets are being announced in advance.</p>
+<div class="ops-actions"><a class="button primary" href="clan-wars.html">LIVE WAR REPORT</a><a class="button" href="teamstructure.html">TEAM STRUCTURE</a><a class="button" href="recruitment.html">RECRUITMENT · 27 SLOTS</a></div>
 </div></section>
-<section class="landing-ops"><div class="container">
-<div class="ops-shell">
-<div class="ops-panel"><div class="ops-panel-head"><span class="ops-label">COMMAND STATUS / WAR CIRCUS</span><span class="ops-status">UNIT ACTIVE</span></div>
-<div class="ops-grid">
-<div class="ops-metric"><span>CLAN ROSTER</span><strong>24</strong><small>Members on roster</small></div>
-<div class="ops-metric"><span>LAST CLAN WAR</span><strong>#1</strong><small>Group placement</small></div>
-<div class="ops-metric"><span>OBJECTIVES</span><strong>8 / 8</strong><small>Nodes captured</small></div>
-<div class="ops-metric"><span>PARTICIPATION</span><strong>54.2%</strong><small>13 of 24 players</small></div>
-</div>
-<div class="ops-actions"><a class="button primary" href="clan-wars.html">VIEW WAR REPORT</a><a class="button" href="timeline.html">CLAN DEVELOPMENT</a></div>
-</div>
-<div class="ops-panel ops-radar"><div class="radar-graphic" aria-hidden="true"><span class="radar-core"></span></div><div class="ops-radar-copy"><div class="ops-label">NEXT OPERATION / 002</div><h3>MORE SHOULDERS. MORE IMPACT.</h3><p>The next step: activate more members and distribute Clan War performance across a wider team.</p><div class="ops-target"><b>+7,000</b><span>INTERNAL TARGET<br>CLAN POINTS</span></div></div></div>
-</div></div></section>
+<section class="section" id="development"><div class="container"><div class="section-head"><div class="eyebrow">CLAN DEVELOPMENT / WAR HISTORY</div><h2>FROM FIRST WAR TO THE CURRENT CAMPAIGN.</h2><p>Permanent development remains visible. War two will be marked provisional until its official final result.</p></div>
+<div class="history-grid"><article class="history-card"><div class="eyebrow">WAR 001 / FINAL</div><h3>FIRST CLAN WAR</h3><strong>66,895</strong><p>Total points · 13 of 21 active</p><div class="dashboard-bar"><i style="width:61.9%"></i></div><b>61.9% participation</b></article>
+<article class="history-card"><div class="eyebrow">WAR 002 / LIVE</div><h3>SECOND CLAN WAR</h3><strong>29,025</strong><p>Current snapshot · 9 of 18 active</p><div class="dashboard-bar"><i style="width:50%"></i></div><b>50.0% participation</b></article></div>
+<p class="dashboard-foot">Participation trend: 61.9% in war one and 50.0% in the ongoing second war. Difference: −11.9 percentage points. The wars have different roster bases (21 and 18).</p></div></section>
 </main>
 <footer><div class="container footer-inner"><span>© WAR CIRCUS</span><div class="footer-links"><a href="../legal/impressum-en.html">LEGAL NOTICE</a><a href="../legal/datenschutz-en.html">PRIVACY</a></div></div></footer>
 <script src="../js/site.js"></script></body></html>
